@@ -1,16 +1,63 @@
-% ==========================================
-% BAB VII PENUTUP
-% ==========================================
 \cleardoublepage
 \chapter{PENUTUP}
 \label{chap:penutup}
+
 \section{Rangkuman Pelaksanaan Pekerjaan}
-Bagian ini menjelaskan rangkuman proses pelaksanaan pekerjaan yang telah dilakukan.
+Kerja praktik di PT Saptaindra Sejati berlangsung dari 19 Juni sampai 31 Agustus 2026 di Departemen Teknologi Informasi. Pekerjaan dimulai dengan memahami lingkungan melalui topologi jaringan dan kajian ruang server, dilanjutkan dengan percobaan perangkat dan pemantauan jaringan. Di atas pemahaman tersebut, penulis mengerjakan bagian keamanan informasi, mulai dari SoA, IRP, Wazuh, sampai edukasi pengguna. Pada tahap berikutnya, perhatian diarahkan pada tata kelola data beserta eksplorasi teknologi pendukungnya. Sepanjang pelaksanaan, hasil pekerjaan dilaporkan dan diperbaiki berdasarkan masukan.
+
 \section{Rangkuman Hasil Pekerjaan}
-Tuliskan rangkuman semua hasil pekerjaan, baik yang sudah maupun yang belum diselesaikan. Sampaikan juga hasil pengembangan keprofesian, peningkatan kompetensi, atau keahlian yang diperoleh.
+Hasil setiap pekerjaan, beserta statusnya pada akhir kerja praktik, dirangkum pada Tabel \ref{tab:hasil}.
+
+\begin{longtable}{@{} L{3.2cm} L{4.6cm} L{5cm} @{}}
+\caption{Rangkuman hasil dan tindak lanjut pekerjaan}\label{tab:hasil}\\
+\toprule
+\textbf{Pekerjaan} & \textbf{Hasil} & \textbf{Status dan tindak lanjut}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Pekerjaan} & \textbf{Hasil} & \textbf{Status dan tindak lanjut}\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Topologi jaringan & Diagram konseptual JAHO dan \textit{job site} & Selesai; perlu diperbarui bila jaringan berubah\\
+Ruang server MACO & Perbandingan tiga konfigurasi dan rekomendasi & Menjadi bahan pertimbangan; perlu penawaran vendor\\
+\textit{Switch} Aruba 6100 & Konfigurasi VLAN, \textit{trunk}, dan PoE & Percobaan; \textit{link aggregation} dan \textit{failover} perlu diuji\\
+LibreNMS & Dasbor, peringatan, dan notifikasi Telegram & Percobaan; belum diterapkan di produksi\\
+SoA ISO 27001 & Pemetaan keberlakuan dan justifikasi & Status penerapan kontrol belum dinilai\\
+IRP & Draf versi 1.3 beserta \textit{playbook} & Perlu pengesahan, simulasi, dan penyelarasan acuan\\
+Wazuh & Instalasi, integrasi, dan dasbor & Percobaan; perlu penyesuaian aturan dan pengamanan\\
+Kesadaran keamanan dan AI & Materi kampanye dan poster & Pelaksanaan dan pengukuran berlanjut setelah kerja praktik\\
+DLM & Draf kerangka, peran, dan retensi & Perlu validasi pemilik data\\
+Purwarupa retensi & Alur rekomendasi dan dasbor & Eksplorasi dengan data tiruan\\
+Azure dan \textit{digital twin} & Pemahaman layanan dan percobaan & Eksplorasi awal\\
+\end{longtable}
+
+Selain keluaran tersebut, kerja praktik ini meningkatkan kompetensi penulis dalam beberapa hal, yaitu membaca dan menerapkan standar keamanan informasi, merancang dan mengonfigurasi jaringan, memasang serta mengintegrasikan alat pemantauan, menyusun dokumen kebijakan dan prosedur, serta menyampaikan hal teknis dalam bahasa yang mudah dipahami.
+
 \section{Evaluasi Diri}
-Tuliskan secara jujur kesan, penilaian penerapan profesionalisme dan etika profesi dalam pekerjaan, refleksi keberhasilan dan kegagalan, introspeksi diri, dan hal-hal yang dapat diperbaiki pada diri Anda pada saat pelaksanaan kerja praktik untuk perbaikan ke depan. Evaluasi diri ini ditulis dalam bentuk pernyataan-pernyataan yang positif dan tidak subyektif berdasarkan hasil penilaian pada kinerja dan kemampuan diri sendiri.
+Dari sisi penerapan profesionalisme, penulis berusaha menyelesaikan setiap penugasan, melaporkan kemajuan, dan memperbaiki hasil berdasarkan masukan. Keberhasilan yang paling terasa adalah kemampuan untuk mulai bekerja pada topik yang belum dikuasai, lalu menghasilkan sesuatu yang dapat didiskusikan, baik berupa dokumen maupun percobaan.
+
+Di sisi lain, banyaknya topik membuat sebagian pekerjaan belum dapat didalami sampai tahap penerapan. Ke depan, penulis perlu lebih awal menyepakati prioritas dan ukuran selesai untuk setiap tugas, mencatat hasil pengujian secara lebih sistematis sehingga keberhasilannya dapat diukur, serta lebih cepat melibatkan calon pengguna dokumen agar asumsi tidak menumpuk sampai akhir.
+
 \section{Saran}
-Berikan saran-saran yang konstruktif untuk perusahaan tempat pelaksanaan kerja praktik, baik yang berkaitan dengan proses pelaksanaan pekerjaan maupun hal-hal lain yang relevan berdasarkan pengalaman selama pelaksanaan kerja praktik.
+Saran untuk perusahaan, khususnya sebagai tindak lanjut pekerjaan ini, adalah sebagai berikut.
+\begin{enumerate}
+    \item Meninjau dan mengesahkan draf IRP, menyelaraskannya dengan NIST SP 800-61 Revisi 3, lalu mengujinya melalui \textit{tabletop exercise}.
+    \item Melanjutkan SoA dengan menilai status penerapan tiap kontrol dan menyusun rencana tindak lanjut untuk yang belum terpenuhi.
+    \item Menguji Wazuh dan LibreNMS pada cakupan terbatas terlebih dahulu, dengan aturan peringatan yang disesuaikan agar tim tidak kewalahan oleh notifikasi.
+    \item Menetapkan pemilik data untuk setiap domain sebelum aturan retensi pada DLM diterapkan atau diotomasi.
+\end{enumerate}
+
+Saran untuk mahasiswa yang akan melaksanakan kerja praktik adalah mencatat kegiatan sejak hari pertama, termasuk alasan di balik setiap keputusan, serta menanyakan sejak awal informasi mana yang boleh dimuat dalam laporan.
+
 \section{Ucapan Terima Kasih}
-Sampaikan ucapakan terima kasih kepada pihak-pihak yang relevan dalam pelaksanaan kerja praktik.
+Penulis mengucapkan terima kasih kepada pihak-pihak berikut.
+\begin{enumerate}
+    \item Bapak Rachmat Firdaus selaku pembimbing lapangan atas arahan dan masukannya.
+    \item Bapak Afi Ganafi selaku \textit{IT Division Head} PT Saptaindra Sejati atas kesempatan yang diberikan.
+    \item Ibu Risma Ridwan selaku \textit{Department Head} atas dukungan selama pelaksanaan kerja praktik.
+    \item Mas Attaf Riski selaku mentor, serta Pak Didin, Pak Risky, dan seluruh anggota tim Teknologi Informasi SIS atas ilmu dan kesediaannya berdiskusi.
+    \item Program Studi Sistem dan Teknologi Informasi ITB beserta dosen pengampu mata kuliah Kerja Praktik.
+    \item Keluarga dan teman-teman yang telah mendukung penulis.
+\end{enumerate}

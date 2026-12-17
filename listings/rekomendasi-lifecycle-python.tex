@@ -1,0 +1,19 @@
+\begin{lstlisting}[language=Python, caption={Fungsi penentu rekomendasi pada purwarupa (dipersingkat)}, label={lst:lifecycle}]
+def _recommend_row(row) -> str:
+    if bool(row.get("BusinessCritical")):
+        return "KEEP"
+
+    if row["DeleteDue"]:
+        sensitive = row["Classification"] in (
+            "Restricted", "Confidential")
+        if sensitive or row["NeedApproval"] == "YES":
+            return "REVIEW"   # ditinjau manusia dulu
+        return "DELETE"
+
+    if row["ArchiveDue"]:
+        low_access = (pd.isna(row["LastAccessDate"])
+                      or row["AccessFrequencyScore"] >= 8)
+        return "ARCHIVE" if low_access else "KEEP"
+
+    return "KEEP"             # masih dalam retensi aktif
+\end{lstlisting}

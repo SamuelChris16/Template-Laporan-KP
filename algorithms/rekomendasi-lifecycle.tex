@@ -1,0 +1,24 @@
+\begin{algorithm}[htbp]
+\caption{Penentuan rekomendasi siklus hidup dokumen}
+\label{alg:lifecycle}
+\begin{algorithmic}[1]
+\Require data dokumen $d$ setelah diklasifikasi dan dinilai
+\Ensure rekomendasi untuk $d$
+\If{$d$ bersifat \textit{business critical}}
+    \State \Return KEEP
+\EndIf
+\If{masa hapus $d$ telah tiba}
+    \If{$d$ \textit{Restricted} atau \textit{Confidential}, atau perlu persetujuan}
+        \State \Return REVIEW
+    \EndIf
+    \State \Return DELETE
+\EndIf
+\If{masa arsip $d$ telah tiba}
+    \If{$d$ jarang atau tidak pernah diakses}
+        \State \Return ARCHIVE
+    \EndIf
+    \State \Return KEEP
+\EndIf
+\State \Return KEEP
+\end{algorithmic}
+\end{algorithm}
