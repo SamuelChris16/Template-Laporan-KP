@@ -1,0 +1,783 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{dama2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=97393db74ae72c0ab4ff3696dc604c6b}{%
+           family={{DAMA International}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Technics Publications}%
+      }
+      \strng{namehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{fullhash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{fullhashraw}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{bibnamehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authorbibnamehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authornamehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authorfullhash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authorfullhashraw}{97393db74ae72c0ab4ff3696dc604c6b}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{{DAMA-DMBOK}: Data Management Body of Knowledge}
+      \field{year}{2017}
+      \field{dateera}{ce}
+    \endentry
+    \entry{fiware}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9d074871806e351ec4bb02c6e3a5e226}{%
+           family={{FIWARE Foundation}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{fullhash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{fullhashraw}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{bibnamehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authorbibnamehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authornamehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authorfullhash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authorfullhashraw}{9d074871806e351ec4bb02c6e3a5e226}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Orion Context Broker Documentation}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://fiware-orion.readthedocs.io/
+      \endverb
+      \verb{url}
+      \verb https://fiware-orion.readthedocs.io/
+      \endverb
+    \endentry
+    \entry{aruba6100}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=25d0d40d878210d747475d8b86803952}{%
+           family={{Hewlett Packard Enterprise}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{25d0d40d878210d747475d8b86803952}
+      \strng{fullhash}{25d0d40d878210d747475d8b86803952}
+      \strng{fullhashraw}{25d0d40d878210d747475d8b86803952}
+      \strng{bibnamehash}{25d0d40d878210d747475d8b86803952}
+      \strng{authorbibnamehash}{25d0d40d878210d747475d8b86803952}
+      \strng{authornamehash}{25d0d40d878210d747475d8b86803952}
+      \strng{authorfullhash}{25d0d40d878210d747475d8b86803952}
+      \strng{authorfullhashraw}{25d0d40d878210d747475d8b86803952}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{HPE} Aruba Networking {CX} 6100 Switch Series: Data Sheet}
+      \field{year}{2025}
+      \field{dateera}{ce}
+    \endentry
+    \entry{huaweifusion}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=60dcbe95276a75f9813f2fa3fb28f39c}{%
+           family={{Huawei Technologies}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{fullhash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{fullhashraw}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{bibnamehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authorbibnamehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authornamehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authorfullhash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authorfullhashraw}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{FusionModule800} Smart Modular Data Center: Data Sheet}
+      \field{year}{2025}
+      \field{dateera}{ce}
+    \endentry
+    \entry{iso27001}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ISO/IEC} 27001:2022 Information Security, Cybersecurity and Privacy Protection --- Information Security Management Systems --- Requirements}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
+    \entry{iso27035}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ISO/IEC} 27035-1:2023 Information Technology --- Information Security Incident Management --- Part 1: Principles and Process}
+      \field{year}{2023}
+      \field{dateera}{ce}
+    \endentry
+    \entry{librenms}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a66cf28cdd22a794238192dad83c11a8}{%
+           family={{LibreNMS}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{bibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorbibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authornamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{LibreNMS Documentation}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.librenms.org/
+      \endverb
+      \verb{url}
+      \verb https://docs.librenms.org/
+      \endverb
+    \endentry
+    \entry{azurelifecycle}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=140864078aeca1c7c35b4beb33c53c34}{%
+           family={{Microsoft}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{bibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorbibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authornamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Azure Blob Storage Lifecycle Management Overview}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview
+      \endverb
+      \verb{url}
+      \verb https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview
+      \endverb
+    \endentry
+    \entry{nist80061r3}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=d311214a28a778cb4f619d27c1d5633c}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71ae069f62e59edcbc88c0886f81d99a}{%
+           family={Rekhi},
+           familyi={R\bibinitperiod},
+           given={Sanjay},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffbf3d2da7973bafe66533b2afd05546}{%
+           family={Souppaya},
+           familyi={S\bibinitperiod},
+           given={Murugiah},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{6116b6f21d49de2d949b0b0247ed70c3}
+      \strng{fullhash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{fullhashraw}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{bibnamehash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{authorbibnamehash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{authornamehash}{6116b6f21d49de2d949b0b0247ed70c3}
+      \strng{authorfullhash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{authorfullhashraw}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{4}
+      \field{number}{NIST SP 800-61r3}
+      \field{title}{Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A {CSF} 2.0 Community Profile}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.6028/NIST.SP.800-61r3
+      \endverb
+    \endentry
+    \entry{alamtri2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=2c22613d7f2a36fa9b5489af544404c2}{%
+           family={{PT AlamTri Resources Indonesia Tbk}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=60005a48dc227f6336478230534e4087}{%
+           family={{AlamTri}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {PT AlamTri Resources Indonesia Tbk}%
+      }
+      \strng{namehash}{60005a48dc227f6336478230534e4087}
+      \strng{fullhash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{fullhashraw}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{bibnamehash}{60005a48dc227f6336478230534e4087}
+      \strng{authorbibnamehash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{authornamehash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{authorfullhash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{authorfullhashraw}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{shortauthorbibnamehash}{60005a48dc227f6336478230534e4087}
+      \strng{shortauthornamehash}{60005a48dc227f6336478230534e4087}
+      \strng{shortauthorfullhash}{60005a48dc227f6336478230534e4087}
+      \strng{shortauthorfullhashraw}{60005a48dc227f6336478230534e4087}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Annual Report 2025}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.alamtri.com/files/news/berkas_eng/2355/ADRO%20Annual%20Report%202025.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.alamtri.com/files/news/berkas_eng/2355/ADRO%20Annual%20Report%202025.pdf
+      \endverb
+    \endentry
+    \entry{uupdp}{legislation}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=824da8e2765619bb86b980b69b5fe59d}{%
+           family={{Republik Indonesia}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{fullhash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{fullhashraw}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{bibnamehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authorbibnamehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authornamehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authorfullhash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authorfullhashraw}{824da8e2765619bb86b980b69b5fe59d}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
+    \entry{wazuh}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6fcdc45608b22bd6317a22b53ab44c64}{%
+           family={{Wazuh}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{bibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorbibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authornamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Wazuh Documentation: Architecture}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://documentation.wazuh.com/current/getting-started/architecture.html
+      \endverb
+      \verb{url}
+      \verb https://documentation.wazuh.com/current/getting-started/architecture.html
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{dama2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=97393db74ae72c0ab4ff3696dc604c6b}{%
+           family={{DAMA International}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Technics Publications}%
+      }
+      \strng{namehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{fullhash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{fullhashraw}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{bibnamehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authorbibnamehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authornamehash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authorfullhash}{97393db74ae72c0ab4ff3696dc604c6b}
+      \strng{authorfullhashraw}{97393db74ae72c0ab4ff3696dc604c6b}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{{DAMA-DMBOK}: Data Management Body of Knowledge}
+      \field{year}{2017}
+      \field{dateera}{ce}
+    \endentry
+    \entry{fiware}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9d074871806e351ec4bb02c6e3a5e226}{%
+           family={{FIWARE Foundation}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{fullhash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{fullhashraw}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{bibnamehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authorbibnamehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authornamehash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authorfullhash}{9d074871806e351ec4bb02c6e3a5e226}
+      \strng{authorfullhashraw}{9d074871806e351ec4bb02c6e3a5e226}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Orion Context Broker Documentation}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://fiware-orion.readthedocs.io/
+      \endverb
+      \verb{url}
+      \verb https://fiware-orion.readthedocs.io/
+      \endverb
+    \endentry
+    \entry{aruba6100}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=25d0d40d878210d747475d8b86803952}{%
+           family={{Hewlett Packard Enterprise}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{25d0d40d878210d747475d8b86803952}
+      \strng{fullhash}{25d0d40d878210d747475d8b86803952}
+      \strng{fullhashraw}{25d0d40d878210d747475d8b86803952}
+      \strng{bibnamehash}{25d0d40d878210d747475d8b86803952}
+      \strng{authorbibnamehash}{25d0d40d878210d747475d8b86803952}
+      \strng{authornamehash}{25d0d40d878210d747475d8b86803952}
+      \strng{authorfullhash}{25d0d40d878210d747475d8b86803952}
+      \strng{authorfullhashraw}{25d0d40d878210d747475d8b86803952}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{HPE} Aruba Networking {CX} 6100 Switch Series: Data Sheet}
+      \field{year}{2025}
+      \field{dateera}{ce}
+    \endentry
+    \entry{huaweifusion}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=60dcbe95276a75f9813f2fa3fb28f39c}{%
+           family={{Huawei Technologies}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{fullhash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{fullhashraw}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{bibnamehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authorbibnamehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authornamehash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authorfullhash}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \strng{authorfullhashraw}{60dcbe95276a75f9813f2fa3fb28f39c}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{FusionModule800} Smart Modular Data Center: Data Sheet}
+      \field{year}{2025}
+      \field{dateera}{ce}
+    \endentry
+    \entry{iso27001}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ISO/IEC} 27001:2022 Information Security, Cybersecurity and Privacy Protection --- Information Security Management Systems --- Requirements}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
+    \entry{iso27035}{manual}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{ISO/IEC} 27035-1:2023 Information Technology --- Information Security Incident Management --- Part 1: Principles and Process}
+      \field{year}{2023}
+      \field{dateera}{ce}
+    \endentry
+    \entry{librenms}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a66cf28cdd22a794238192dad83c11a8}{%
+           family={{LibreNMS}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{bibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorbibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authornamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{LibreNMS Documentation}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.librenms.org/
+      \endverb
+      \verb{url}
+      \verb https://docs.librenms.org/
+      \endverb
+    \endentry
+    \entry{azurelifecycle}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=140864078aeca1c7c35b4beb33c53c34}{%
+           family={{Microsoft}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{bibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorbibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authornamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Azure Blob Storage Lifecycle Management Overview}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview
+      \endverb
+      \verb{url}
+      \verb https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview
+      \endverb
+    \endentry
+    \entry{nist80061r3}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=d311214a28a778cb4f619d27c1d5633c}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71ae069f62e59edcbc88c0886f81d99a}{%
+           family={Rekhi},
+           familyi={R\bibinitperiod},
+           given={Sanjay},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ffbf3d2da7973bafe66533b2afd05546}{%
+           family={Souppaya},
+           familyi={S\bibinitperiod},
+           given={Murugiah},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ea98e3682d33480471e822adaacdc41}{%
+           family={Scarfone},
+           familyi={S\bibinitperiod},
+           given={Karen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {National Institute of Standards}%
+        {Technology}%
+      }
+      \strng{namehash}{6116b6f21d49de2d949b0b0247ed70c3}
+      \strng{fullhash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{fullhashraw}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{bibnamehash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{authorbibnamehash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{authornamehash}{6116b6f21d49de2d949b0b0247ed70c3}
+      \strng{authorfullhash}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \strng{authorfullhashraw}{e6c96219fb8ce12287fcfd6a68b79de0}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{4}
+      \field{number}{NIST SP 800-61r3}
+      \field{title}{Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A {CSF} 2.0 Community Profile}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.6028/NIST.SP.800-61r3
+      \endverb
+    \endentry
+    \entry{alamtri2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=2c22613d7f2a36fa9b5489af544404c2}{%
+           family={{PT AlamTri Resources Indonesia Tbk}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=60005a48dc227f6336478230534e4087}{%
+           family={{AlamTri}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {PT AlamTri Resources Indonesia Tbk}%
+      }
+      \strng{namehash}{60005a48dc227f6336478230534e4087}
+      \strng{fullhash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{fullhashraw}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{bibnamehash}{60005a48dc227f6336478230534e4087}
+      \strng{authorbibnamehash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{authornamehash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{authorfullhash}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{authorfullhashraw}{2c22613d7f2a36fa9b5489af544404c2}
+      \strng{shortauthorbibnamehash}{60005a48dc227f6336478230534e4087}
+      \strng{shortauthornamehash}{60005a48dc227f6336478230534e4087}
+      \strng{shortauthorfullhash}{60005a48dc227f6336478230534e4087}
+      \strng{shortauthorfullhashraw}{60005a48dc227f6336478230534e4087}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Annual Report 2025}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.alamtri.com/files/news/berkas_eng/2355/ADRO%20Annual%20Report%202025.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.alamtri.com/files/news/berkas_eng/2355/ADRO%20Annual%20Report%202025.pdf
+      \endverb
+    \endentry
+    \entry{uupdp}{legislation}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=824da8e2765619bb86b980b69b5fe59d}{%
+           family={{Republik Indonesia}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{fullhash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{fullhashraw}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{bibnamehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authorbibnamehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authornamehash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authorfullhash}{824da8e2765619bb86b980b69b5fe59d}
+      \strng{authorfullhashraw}{824da8e2765619bb86b980b69b5fe59d}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi}
+      \field{year}{2022}
+      \field{dateera}{ce}
+    \endentry
+    \entry{wazuh}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6fcdc45608b22bd6317a22b53ab44c64}{%
+           family={{Wazuh}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{bibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorbibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authornamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Wazuh Documentation: Architecture}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://documentation.wazuh.com/current/getting-started/architecture.html
+      \endverb
+      \verb{url}
+      \verb https://documentation.wazuh.com/current/getting-started/architecture.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
