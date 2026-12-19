@@ -4,9 +4,7 @@
 \section{Gambaran Umum Pekerjaan}
 \label{sec:gambaran-umum}
 
-Pekerjaan selama kerja praktik terbagi ke dalam tiga bidang, yaitu infrastruktur, keamanan informasi, dan tata kelola data. Ketiganya tidak berdiri sendiri. Infrastruktur menjadi jalur tempat data mengalir, keamanan informasi melindungi jalur dan datanya, lalu tata kelola data mengatur apa yang terjadi pada data tersebut dari awal sampai akhir. Urutan pembahasan pada bab ini mengikuti alur tersebut.
-
-Hampir setiap pekerjaan dijalankan dengan pola yang sama, seperti pada Gambar \ref{fig:pola-kerja}. Penulis terlebih dahulu memahami kebutuhan dan kondisi yang ada, mempelajari standar atau dokumentasi acuan, menyusun rancangan atau melakukan uji coba, kemudian melaporkan hasilnya. Masukan yang diterima digunakan untuk memperbaiki hasil pada putaran berikutnya.
+Pekerjaan selama kerja praktik terbagi ke dalam tiga bidang, yaitu infrastruktur, keamanan informasi, dan tata kelola data. Setiap bidang saling berhubungan satu sama lain. Infrastruktur menjadi jalur tempat data mengalir, keamanan informasi melindungi jalur dan datanya, lalu tata kelola data mengatur apa yang terjadi pada data tersebut dari awal sampai akhir. Hampir setiap pekerjaan dijalankan dengan pola yang sama, seperti pada Gambar \ref{fig:pola-kerja}. Penulis terlebih dahulu memahami kebutuhan dan kondisi yang ada, mempelajari standar atau dokumentasi acuan, menyusun rancangan atau melakukan uji coba, kemudian melaporkan hasilnya. Masukan yang diterima digunakan untuk memperbaiki hasil pada putaran berikutnya.
 
 \begin{figure}[htbp]
 \centering
@@ -42,7 +40,6 @@ Secara kronologis, beberapa pekerjaan berlangsung bersamaan. Ringkasannya disaji
 \end{tabularx}
 \end{table}
 
-% =====================================================================
 \section{Infrastruktur Teknologi Informasi}
 \label{sec:infrastruktur}
 
@@ -53,7 +50,7 @@ Bidang infrastruktur menjadi titik awal karena memberikan gambaran menyeluruh te
 
 \subsubsection{Tujuan dan Proses}
 
-Sebelum membahas perlindungan atau pemantauan, perlu diketahui terlebih dahulu bagaimana kantor pusat dan \textit{job site} saling terhubung. Penulis mendiskusikan kondisi jaringan bersama tim, menggambarkannya dalam bentuk diagram, kemudian merevisinya beberapa kali sampai alurnya sesuai. Diagram disusun dengan draw.io dan difinalkan pada awal Juli 2026.
+Sebelum membahas perlindungan atau pemantauan, perlu diketahui terlebih dahulu bagaimana HO dan \textit{job site} saling terhubung. Penulis mendiskusikan kondisi jaringan bersama tim, menggambarkannya dalam bentuk diagram, kemudian merevisinya beberapa kali sampai alurnya sesuai. Diagram disusun dengan draw.io dan difinalkan pada awal Juli 2026.
 
 \subsubsection{Hasil}
 
@@ -62,13 +59,13 @@ Gambar \ref{fig:topologi} menunjukkan hasil pemetaan secara konseptual. Pola yan
 \begin{sidewaysfigure}
 \centering
 \includegraphics[width=\textheight,height=0.85\textwidth,keepaspectratio]{images/topologi-jaringan.pdf}
-\caption{Topologi konseptual jaringan kantor pusat dan \textit{job site} SIS}
+\caption{Topologi konseptual jaringan HO dan \textit{job site} SIS}
 \label{fig:topologi}
 \end{sidewaysfigure}
 
 Beberapa hal penting dari topologi tersebut adalah sebagai berikut.
 \begin{enumerate}
-    \item Kantor pusat (JAHO) menjadi penghubung utama. Akses ke sistem SAP dari \textit{job site} dilakukan melalui JAHO.
+    \item HO (JAHO) menjadi penghubung utama. Akses ke sistem SAP dari \textit{job site} dilakukan melalui JAHO.
     \item Semua lokasi dapat mengakses layanan \textit{cloud} secara langsung, sementara \textit{job site} tetap memiliki server lokal untuk penyimpanan.
     \item Untuk komunikasi di area operasi, SERA menggunakan \textit{private} LTE (4G), sedangkan ADMO dan MACO menggunakan \textit{radio link}. Jalur ini mendukung layanan seperti \textit{dispatch}, pemantauan, dasbor, pelacakan, dan komunikasi.
 \end{enumerate}
@@ -376,7 +373,7 @@ Pesan utamanya adalah mengutamakan AI resmi perusahaan. Jika terpaksa menggunaka
 \section{Tata Kelola Data}
 \label{sec:data}
 
-Setelah jalur dan pengamanannya dibahas, pertanyaan berikutnya adalah bagaimana data itu sendiri dikelola. Data dari \textit{job site} dan kantor pusat terus bertambah. Tanpa aturan, data dapat terduplikasi, sulit ditelusuri, dan tidak jelas kapan harus diarsipkan atau dihapus.
+Setelah jalur dan pengamanannya dibahas, pertanyaan berikutnya adalah bagaimana data itu sendiri dikelola. Data dari \textit{job site} dan HO terus bertambah. Tanpa aturan, data dapat terduplikasi, sulit ditelusuri, dan tidak jelas kapan harus diarsipkan atau dihapus.
 
 \subsection{Draf Kerangka \textit{Data Lifecycle Management}}
 \label{subsec:dlm}
