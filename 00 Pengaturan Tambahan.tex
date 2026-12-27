@@ -25,6 +25,10 @@
   \IfFileExists{images/#2.jpg}{\includegraphics[width=#1,height=0.55\textheight,keepaspectratio]{images/#2.jpg}}{%
   \kotakgambar{#2}{#3}}}}}
 
+% Daftar Isi cukup sampai tingkat III.2.1. Subjudul Kebutuhan, Pelaksanaan, dan Hasil
+% berulang di setiap pekerjaan sehingga tidak ditampilkan.
+\setcounter{tocdepth}{2}
+
 % Penanda pemakaian pertama sebuah singkatan (dirujuk di Daftar Singkatan).
 \newcommand{\sg}[1]{\phantomsection\label{sg:#1}}
 

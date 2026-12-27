@@ -3,10 +3,10 @@
 \label{chap:penutup}
 
 \section{Rangkuman Pelaksanaan Pekerjaan}
-Kerja praktik di PT Saptaindra Sejati berlangsung dari 19 Juni sampai 31 Agustus 2026 di Departemen \textit{IT Planning \& Infrastructure}. Pekerjaan dimulai dengan memahami lingkungan melalui topologi jaringan dan kajian ruang server, dilanjutkan dengan percobaan perangkat dan pemantauan jaringan. Di atas pemahaman tersebut, penulis mengerjakan bagian keamanan informasi, mulai dari SoA, IRP, Wazuh, sampai edukasi pengguna. Pada tahap berikutnya, perhatian diarahkan pada tata kelola data beserta eksplorasi teknologi pendukungnya. Sepanjang pelaksanaan, hasil pekerjaan dilaporkan dan diperbaiki berdasarkan masukan.
+Kerja praktik di SIS berlangsung dari 19 Juni sampai 31 Agustus 2026 di Departemen \textit{IT Planning \& Infrastructure}. Dua minggu pertama dipakai untuk mengenal lingkungan melalui kajian ruang server, pemetaan topologi jaringan, dan SoA. Pada bulan Juli, penulis menyusun draf IRP, mengonfigurasi \textit{switch}, serta memasang LibreNMS dan Wazuh. Bulan Agustus lebih banyak diisi dengan draf DLM, eksplorasi Azure dan \textit{digital twin}, finalisasi IRP, serta laporan kemajuan kepada pimpinan.
 
 \section{Rangkuman Hasil Pekerjaan}
-Hasil setiap pekerjaan, beserta statusnya pada akhir kerja praktik, dirangkum pada Tabel \ref{tab:hasil}.
+Tabel \ref{tab:hasil} merangkum hasil setiap pekerjaan beserta statusnya pada akhir kerja praktik. Sebagian besar masih berupa draf atau percobaan, sehingga kolom terakhir mencantumkan langkah yang diperlukan sebelum hasilnya dapat dipakai.
 
 \begin{longtable}{@{} L{3.2cm} L{4.6cm} L{5cm} @{}}
 \caption{Rangkuman hasil dan tindak lanjut pekerjaan}\label{tab:hasil}\\
@@ -21,10 +21,10 @@ Hasil setiap pekerjaan, beserta statusnya pada akhir kerja praktik, dirangkum pa
 \bottomrule
 \endlastfoot
 Topologi jaringan & Diagram konseptual JAHO dan \textit{job site} & Selesai; perlu diperbarui bila jaringan berubah\\
-Ruang server MACO & Perbandingan tiga konfigurasi dan rekomendasi & Menjadi bahan pertimbangan; perlu penawaran vendor\\
-\textit{Switch} Aruba 6100 & Konfigurasi VLAN, \textit{trunk}, dan PoE & Percobaan; \textit{link aggregation} dan \textit{failover} perlu diuji\\
-LibreNMS & Dasbor, peringatan, dan notifikasi Telegram & Percobaan; belum diterapkan di produksi\\
 Jaringan FMS ADMO & Bahan presentasi & Selesai dan telah dipresentasikan\\
+Ruang server MACO & Perbandingan tiga konfigurasi dan rekomendasi & Menjadi bahan pertimbangan; perlu penawaran vendor\\
+\textit{Switch} Aruba 6100 & Konfigurasi VLAN, \textit{trunk}, dan PoE & Percobaan; VLAN 20 dan 50, \textit{link aggregation}, dan \textit{failover} perlu diuji\\
+LibreNMS & Dasbor, peringatan, dan notifikasi Telegram & Percobaan; belum diterapkan di produksi\\
 SoA ISO 27001 & Pemetaan keberlakuan dan justifikasi & Status penerapan kontrol belum dinilai\\
 IRP & Draf versi 1.3 beserta \textit{playbook} & Perlu pengesahan, simulasi, dan penyelarasan acuan\\
 Wazuh & Instalasi, integrasi, dan dasbor & Percobaan; perlu penyesuaian aturan dan pengamanan\\
@@ -34,23 +34,23 @@ Purwarupa retensi & Alur rekomendasi dan dasbor & Eksplorasi dengan data tiruan\
 Azure dan \textit{digital twin} & Pemahaman layanan dan percobaan & Eksplorasi awal\\
 \end{longtable}
 
-Selain keluaran tersebut, kerja praktik ini meningkatkan kompetensi penulis dalam beberapa hal, yaitu membaca dan menerapkan standar keamanan informasi, merancang dan mengonfigurasi jaringan, memasang serta mengintegrasikan alat pemantauan, menyusun dokumen kebijakan dan prosedur, serta menyampaikan hal teknis dalam bahasa yang mudah dipahami.
+Dari pekerjaan tersebut, penulis belajar membaca standar keamanan informasi dan menerjemahkannya ke dalam konteks perusahaan, mengonfigurasi \textit{switch} dan memantaunya, menghubungkan beberapa alat pemantauan, serta menulis prosedur yang dapat diikuti orang lain. Penulis juga berlatih menjelaskan pekerjaan teknis dengan bahasa yang mudah dipahami.
 
 \section{Evaluasi Diri}
-Dari sisi penerapan profesionalisme, penulis berusaha menyelesaikan setiap penugasan, melaporkan kemajuan, dan memperbaiki hasil berdasarkan masukan. Keberhasilan yang paling terasa adalah kemampuan untuk mulai bekerja pada topik yang belum dikuasai, lalu menghasilkan sesuatu yang dapat didiskusikan, baik berupa dokumen maupun percobaan.
+Hal yang menurut penulis berjalan baik adalah kemampuan memulai topik yang belum dikuasai. Wazuh, FIWARE, dan DAMA-DMBOK, misalnya, dipelajari dari dokumentasinya sambil langsung dicoba atau dituliskan ke dalam draf. Dengan cara itu, setiap topik menghasilkan sesuatu yang dapat ditunjukkan dan didiskusikan, meskipun belum sempurna.
 
-Di sisi lain, banyaknya topik membuat sebagian pekerjaan belum dapat didalami sampai tahap penerapan. Ke depan, penulis perlu lebih awal menyepakati prioritas dan ukuran selesai untuk setiap tugas, mencatat hasil pengujian secara lebih sistematis sehingga keberhasilannya dapat diukur, serta lebih cepat melibatkan calon pengguna dokumen agar asumsi tidak menumpuk sampai akhir.
+Kekurangannya, jumlah topik yang banyak membuat beberapa pekerjaan berhenti pada tahap percobaan. Hasil pengujian juga belum selalu dicatat dengan ukuran yang jelas, sehingga sulit menilai seberapa jauh sebuah percobaan sudah berhasil. Untuk pekerjaan berikutnya, penulis perlu menyepakati prioritas dan kriteria selesai sejak awal, mencatat hasil uji secara teratur, dan melibatkan calon pengguna dokumen lebih cepat agar asumsi tidak menumpuk sampai akhir.
 
 \section{Saran}
-Saran untuk perusahaan, khususnya sebagai tindak lanjut pekerjaan ini, adalah sebagai berikut.
+Untuk perusahaan, penulis menyarankan empat tindak lanjut berikut.
 \begin{enumerate}
-    \item Meninjau dan mengesahkan draf IRP, menyelaraskannya dengan NIST SP 800-61 Revisi 3, lalu mengujinya melalui \textit{tabletop exercise}.
-    \item Melanjutkan SoA dengan menilai status penerapan tiap kontrol dan menyusun rencana tindak lanjut untuk yang belum terpenuhi.
-    \item Menguji Wazuh dan LibreNMS pada cakupan terbatas terlebih dahulu, dengan aturan peringatan yang disesuaikan agar tim tidak kewalahan oleh notifikasi.
-    \item Menetapkan pemilik data untuk setiap domain sebelum aturan retensi pada DLM diterapkan atau diotomasi.
+    \item Draf IRP ditinjau dan disahkan setelah diselaraskan dengan NIST SP 800-61 Revisi 3, kemudian diuji melalui \textit{tabletop exercise}.
+    \item SoA dilanjutkan dengan menilai status penerapan setiap kontrol, disertai rencana untuk kontrol yang belum terpenuhi.
+    \item LibreNMS dan Wazuh dicoba pada beberapa perangkat terlebih dahulu. Aturan peringatannya perlu disesuaikan agar tim tidak kewalahan oleh notifikasi yang tidak penting.
+    \item Pemilik data untuk setiap domain ditetapkan sebelum aturan retensi pada DLM diterapkan atau diotomasi.
 \end{enumerate}
 
-Saran untuk mahasiswa yang akan melaksanakan kerja praktik adalah mencatat kegiatan sejak hari pertama, termasuk alasan di balik setiap keputusan, serta menanyakan sejak awal informasi mana yang boleh dimuat dalam laporan.
+Untuk mahasiswa yang akan melaksanakan kerja praktik, penulis menyarankan agar kegiatan dan alasan di balik setiap keputusan dicatat sejak hari pertama. Tanyakan pula sejak awal informasi mana yang boleh dimuat dalam laporan, karena hal ini menentukan bahan yang dapat dikumpulkan.
 
 \section{Ucapan Terima Kasih}
 Penulis mengucapkan terima kasih kepada pihak-pihak berikut.

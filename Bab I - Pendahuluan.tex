@@ -4,16 +4,20 @@
 \section{Latar Belakang}
 \label{sec:latar-belakang}
 
-Dalam lingkungan akademik, bidang jaringan komputer, keamanan informasi, dan pengelolaan data umumnya diajarkan sebagai disiplin yang terpisah. Namun, pada praktik industri, ketiga aspek tersebut berintegrasi dalam satu ekosistem operasional yang dituntut bekerja secara berkesinambungan. Keterkaitan ini tercermin secara nyata pada operasional PT Saptaindra Sejati (SIS)\sg{SIS}, sebuah kontraktor jasa pertambangan di bawah naungan grup AlamTri yang bergerak di bidang penambangan, pekerjaan sipil, pembangunan infrastruktur, serta logistik darat \autocite{alamtri2025}. Meskipun kegiatan operasional tersebar di berbagai lokasi tambang yang terpisah secara geografis dari HO (\textit{Head Office})\sg{HO}, seluruh aliran data dan proses pengambilan keputusan tetap saling terhubung. Komitmen terhadap integrasi ini diperkuat melalui pembangunan \textit{Command Center} di HO Jakarta pada tahun 2025 yang diresmikan pada 4 Februari 2026 guna memantau aspek keselamatan kerja, aktivitas produksi, hingga pengangkutan batu bara \autocite{alamtri2025}. Seiring meningkatnya ketergantungan terhadap data dan sistem digital tersebut, setiap gangguan jaringan, kebocoran informasi, maupun ketidakakuratan data berpotensi menimbulkan dampak yang signifikan terhadap kelangsungan operasi perusahaan.
+Kegiatan tambang PT Saptaindra Sejati (SIS)\sg{SIS} berlangsung jauh dari kantor pusatnya. Alat berat bekerja di beberapa lokasi di Kalimantan, sedangkan sistem inti dan sebagian pengambilan keputusan berada di \textit{Head Office} (HO)\sg{HO} di Jakarta. SIS adalah kontraktor jasa pertambangan di bawah grup AlamTri yang mengerjakan penambangan, pekerjaan sipil, pembangunan infrastruktur, dan logistik darat \autocite{alamtri2025}. Dengan lokasi yang terpisah sejauh itu, data dari lapangan baru berguna bagi kantor pusat apabila jaringan yang membawanya berjalan dengan baik.
+
+Contoh paling jelas adalah \textit{Command Center} di HO Jakarta, yang dibangun pada tahun 2025 dan diresmikan pada 4 Februari 2026. Dari ruang ini perusahaan memantau keselamatan kerja, produksi, dan pengangkutan batu bara \autocite{alamtri2025}. Jika sambungan ke lokasi tambang terputus, pemantauan ikut terganggu. Jika akun seorang karyawan diambil alih, pelaku dapat memakainya untuk masuk ke data perusahaan. Jika data yang sama tercatat berbeda di dua tempat, laporan yang dihasilkan sulit dijadikan dasar keputusan.
+
+Dari gambaran tersebut, ada tiga kebutuhan yang saling berkaitan. Perusahaan memerlukan infrastruktur jaringan yang andal agar data sampai ke tujuan, pengamanan dan rencana penanganan insiden agar sistem tidak mudah disusupi, serta aturan pengelolaan data agar jelas data apa yang disimpan, diarsipkan, atau dihapus. Pekerjaan penulis selama kerja praktik berada di ketiga area ini.
 
 \isi{ISI: 2--3 kalimat mengapa Anda memilih SIS sebagai tempat kerja praktik, misalnya apa yang ingin dipelajari dan mengapa SIS cocok untuk itu.}
 
-Menjawab tantangan tersebut, perusahaan perlu memenuhi tiga kebutuhan fundamental yang saling menopang, yaitu penyediaan infrastruktur jaringan yang andal guna menjamin kelancaran transmisi data dari lokasi tambang, perlindungan sistem informasi beserta kesiapan respons terhadap insiden keamanan, serta penerapan tata kelola data sejak tahap penciptaan hingga pemusnahan agar tidak terjadi penumpukan tanpa aturan. Pelaksanaan kerja praktik yang diuraikan dalam laporan ini berada pada irisan ketiga kebutuhan tersebut. Melalui penempatan di Departemen \textit{IT Planning \& Infrastructure} SIS, penulis berkontribusi secara langsung pada inisiatif di bidang infrastruktur, keamanan informasi, dan tata kelola data dengan cakupan pekerjaan mulai dari penyusunan kajian dan dokumen kebijakan hingga konfigurasi perangkat serta uji coba perangkat lunak.
+Penulis ditempatkan di Departemen \textit{IT Planning \& Infrastructure}. Kerja praktik ini bertujuan membantu departemen tersebut melalui kajian, rancangan, draf dokumen, dan uji coba perangkat lunak. Bagi penulis, kerja praktik ini juga menjadi kesempatan untuk memakai materi kuliah tentang jaringan komputer, keamanan informasi, dan pengelolaan data pada persoalan yang benar-benar dihadapi perusahaan.
 
 \section{Tempat dan Waktu Pelaksanaan}
 \label{sec:tempat-waktu}
 
-Kerja praktik dilaksanakan dengan rincian pada Tabel \ref{tab:pelaksanaan}.
+Kerja praktik dilaksanakan di HO SIS, Jakarta, selama sekitar sepuluh minggu. Rinciannya terdapat pada Tabel \ref{tab:pelaksanaan}.
 
 \begin{table}[htbp]
 \caption{Tempat dan waktu pelaksanaan kerja praktik}
@@ -35,22 +39,23 @@ Mentor & Attaf Riski\\
 \section{Ruang Lingkup Kerja Praktik}
 \label{sec:ruang-lingkup}
 
-Pekerjaan selama kerja praktik dikelompokkan ke dalam tiga bidang berikut.
+Pekerjaan penulis dikelompokkan ke dalam tiga bidang.
 \begin{enumerate}
-    \item \textbf{Infrastruktur teknologi informasi}, meliputi pemetaan topologi jaringan, evaluasi konfigurasi ruang server \textit{Command Center} di \textit{site} MACO, konfigurasi \textit{switch}, uji coba pemantauan jaringan, dan bahan presentasi jaringan khusus FMS di ADMO.
-    \item \textbf{Keamanan informasi}, meliputi penyusunan \textit{Statement of Applicability} (SoA)\sg{SoA} ISO/IEC 27001:2022, draf \textit{Incident Response Plan} (IRP)\sg{IRP}, uji coba implementasi Wazuh, serta materi kesadaran keamanan siber dan penggunaan \textit{Artificial Intelligence} (AI)\sg{AI}.
-    \item \textbf{Tata kelola data}, meliputi penyusunan draf \textit{Data Lifecycle Management} (DLM)\sg{DLM}, pembuatan purwarupa awal sistem rekomendasi retensi dokumen, serta eksplorasi layanan \textit{cloud} dan \textit{digital twin}.
+    \item \textbf{Infrastruktur teknologi informasi}, yaitu memetakan topologi jaringan, menyiapkan bahan presentasi jaringan khusus untuk \textit{Fleet Management System} (FMS)\sg{FMS}, mengevaluasi konfigurasi ruang server \textit{Command Center} di lokasi tambang MACO, mengonfigurasi \textit{switch}, dan mencoba pemantauan jaringan.
+    \item \textbf{Keamanan informasi}, yaitu menyusun \textit{Statement of Applicability} (SoA)\sg{SoA} ISO/IEC 27001:2022, menyusun draf \textit{Incident Response Plan} (IRP)\sg{IRP}, mencoba Wazuh, serta menyiapkan materi kesadaran keamanan siber dan panduan penggunaan \textit{Artificial Intelligence} (AI)\sg{AI}.
+    \item \textbf{Tata kelola data}, yaitu menyusun draf \textit{Data Lifecycle Management} (DLM)\sg{DLM}, membuat purwarupa rekomendasi retensi dokumen, serta mempelajari layanan \textit{cloud} dan \textit{digital twin}.
 \end{enumerate}
 
-Untuk menjaga kerahasiaan perusahaan, pembahasan difokuskan pada proses, struktur, dan pertimbangan teknis, tanpa memuat alamat jaringan, data kontak, maupun isi dokumen rahasia. Uji coba perangkat lunak dilakukan pada lingkungan percobaan, sehingga angka yang tampil pada tangkapan layar bukan data insiden atau data operasional dari pihak perusahaan.
+Sebagian bahan pekerjaan bersifat internal. Karena itu, laporan ini membahas proses, struktur, dan pertimbangan teknisnya tanpa memuat alamat jaringan, data kontak, maupun isi dokumen rahasia. Perangkat lunak dicoba di lingkungan percobaan, sehingga angka pada tangkapan layar tidak menggambarkan insiden atau data operasional perusahaan.
 
 \section{Sistematika Penulisan}
 \label{sec:sistematika}
 
-Laporan ini terdiri atas empat bab yang disusun berurutan.
+Laporan ini terdiri atas empat bab dan dua lampiran.
 \begin{enumerate}
-    \item \textbf{Bab I Pendahuluan} menjelaskan mengapa pekerjaan ini dibutuhkan, tempat dan waktu pelaksanaan, serta ruang lingkupnya.
-    \item \textbf{Bab II Organisasi dan Lingkungan} mengenalkan perusahaan, unit kerja, dan lingkungan tempat pekerjaan dilakukan.
-    \item \textbf{Bab III Pekerjaan} menguraikan pelaksanaan setiap pekerjaan, mulai dari infrastruktur, keamanan informasi, sampai tata kelola data, termasuk kolaborasi, kendala, dan etika profesional yang dijalankan.
-    \item \textbf{Bab IV Penutup} merangkum hasil, mengevaluasi diri, memberikan saran, dan menyampaikan ucapan terima kasih.
+    \item \textbf{Bab I Pendahuluan} berisi latar belakang, tempat dan waktu pelaksanaan, ruang lingkup, serta sistematika penulisan.
+    \item \textbf{Bab II Organisasi dan Lingkungan} menjelaskan profil perusahaan, struktur organisasi, unit kerja, dan lingkungan kerja penulis.
+    \item \textbf{Bab III Pekerjaan} menguraikan pekerjaan di bidang infrastruktur, keamanan informasi, dan tata kelola data, lalu membahas kolaborasi, kendala, dan etika kerja.
+    \item \textbf{Bab IV Penutup} merangkum pelaksanaan dan hasil pekerjaan, kemudian menyampaikan evaluasi diri, saran, dan ucapan terima kasih.
+    \item \textbf{Lampiran A} memuat rekapitulasi kegiatan mingguan, sedangkan \textbf{Lampiran B} memuat surat keterangan kerja praktik dari perusahaan.
 \end{enumerate}

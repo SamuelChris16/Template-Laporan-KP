@@ -1,20 +1,20 @@
 \chapter{ORGANISASI DAN LINGKUNGAN}
 \label{chap:organisasi_lingkungan}
 
-Sebelum membahas pekerjaan, bab ini menjelaskan perusahaan dan unit tempat pekerjaan tersebut berlangsung. Konteks ini penting karena banyak pertimbangan pada Bab \ref{chap:judul-pekerjaan} berasal dari cara perusahaan beroperasi, terutama adanya lokasi tambang yang jauh dari HO.
+Banyak pertimbangan teknis pada Bab \ref{chap:judul-pekerjaan} berawal dari cara SIS beroperasi, terutama karena lokasi tambangnya jauh dari HO. Bab ini menjelaskan perusahaan, unit tempat penulis bekerja, dan suasana kerjanya sebagai bekal untuk membaca bab berikutnya.
 
 \section{Profil Perusahaan}
 \label{sec:profil}
 
-PT Saptaindra Sejati (SIS) merupakan anak perusahaan PT AlamTri Resources Indonesia Tbk, yang sebelumnya bernama PT Adaro Energy Indonesia Tbk. SIS dikenal sebagai salah satu kontraktor pertambangan terkemuka di Indonesia dengan layanan jasa penambangan, pekerjaan sipil, pembangunan infrastruktur, dan logistik darat, didukung lebih dari 2.500 unit alat berat \autocite{alamtri2025}. Sepanjang tahun 2025, SIS mencatat pemindahan lapisan penutup sebesar 201,01 juta \textit{bank cubic meter} dan pengangkutan batu bara sebesar 66,55 juta ton \autocite{alamtri2025}.
+SIS adalah anak perusahaan PT AlamTri Resources Indonesia Tbk, yang sebelumnya bernama PT Adaro Energy Indonesia Tbk. Layanannya mencakup jasa penambangan, pekerjaan sipil, pembangunan infrastruktur, dan logistik darat, dengan lebih dari 2.500 unit alat berat. Sepanjang tahun 2025, SIS memindahkan 201,01 juta \textit{bank cubic meter} lapisan penutup dan mengangkut 66,55 juta ton batu bara \autocite{alamtri2025}.
 
-Skala tersebut memberikan gambaran mengenai peran teknologi informasi di SIS. Data produksi, kondisi alat, dan keselamatan kerja dihasilkan setiap hari di lokasi tambang. Melalui \textit{Command Center} di HO, sebagian data itu digunakan untuk memantau operasi, misalnya lewat dasbor produksi, data \textit{fleet management system}, GPS, \textit{drone}, dan kamera berbasis AI \autocite{alamtri2025}.
+Angka sebesar itu berarti setiap hari ada banyak data yang lahir di lokasi tambang, mulai dari hasil produksi, kondisi alat, sampai catatan keselamatan. Sebagian data tersebut dipantau dari \textit{Command Center} di HO melalui dasbor produksi, data FMS, GPS, \textit{drone}, dan kamera berbasis AI \autocite{alamtri2025}. Divisi teknologi informasi bertugas menjaga agar aliran data ini tetap berjalan dan aman.
 
-Sebagai bagian dari grup AlamTri, SIS berada di bawah visi induk perusahaan, yaitu menjadi grup pertambangan dan energi terkemuka di Indonesia \autocite{alamtri2025}. Misi grup mencakup upaya memuaskan pelanggan, mengembangkan karyawan, bermitra dengan pemasok, mendukung pembangunan masyarakat dan negara, mengutamakan lingkungan yang aman dan berkelanjutan, serta memaksimalkan nilai bagi pemegang saham \autocite{alamtri2025}.
+Sebagai bagian dari grup AlamTri, SIS mengikuti visi induk perusahaannya, yaitu menjadi grup pertambangan dan energi terkemuka di Indonesia. Misi grup mencakup kepuasan pelanggan, pengembangan karyawan, kemitraan dengan pemasok, pembangunan masyarakat dan negara, keselamatan serta kelestarian lingkungan, dan nilai bagi pemegang saham \autocite{alamtri2025}.
 
 \isi{ISI: sejarah singkat SIS (tahun berdiri dan tonggak penting) serta visi dan misi khusus SIS bila ada, dari materi resmi HR.}
 
-Dalam laporan ini, lokasi kerja SIS disebut dengan kode internalnya, sebagaimana dirangkum pada Tabel \ref{tab:lokasi}.\sg{JAHO}
+Di lingkungan internal, setiap lokasi kerja disebut dengan kodenya. Laporan ini memakai kode yang sama, seperti tercantum pada Tabel \ref{tab:lokasi}. Istilah \textit{job site} merujuk pada ketiga lokasi di Kalimantan.\sg{JAHO}
 
 \begin{table}[htbp]
 \caption{Kode lokasi SIS yang digunakan dalam laporan}
@@ -35,17 +35,17 @@ MACO & \textit{Job site} di Kalimantan Tengah\\
 \section{Struktur Organisasi}
 \label{sec:struktur-organisasi}
 
-Penulis mengikuti program kerja praktik sebagai \textit{Student Program} di lingkungan Divisi Teknologi Informasi SIS. Divisi ini dipimpin oleh seorang \textit{Division Head} dan membawahkan departemen yang dipimpin oleh \textit{Department Head}, salah satunya berkaitan dengan perencanaan dan infrastruktur teknologi informasi (\textit{IT Planning \& Infrastructure}). Posisi penulis dalam struktur tersebut ditunjukkan pada Gambar \ref{fig:struktur}. \isi{KONFIRMASI ke pembimbing: garis hubungan antara pembimbing lapangan, mentor, dan Department Head pada bagan.}
+Penulis bergabung sebagai peserta \textit{Student Program} di Divisi Teknologi Informasi. Divisi ini dipimpin oleh seorang \textit{Division Head} dan terbagi ke dalam beberapa departemen, masing-masing dipimpin oleh \textit{Department Head}. Salah satunya adalah Departemen \textit{IT Planning \& Infrastructure}, tempat penulis bekerja. Gambar \ref{fig:struktur} menunjukkan posisi penulis di dalam struktur tersebut. \isi{KONFIRMASI ke pembimbing: garis hubungan antara pembimbing lapangan, mentor, dan Department Head pada bagan.}
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[node distance=0.6cm and 0.8cm]
-  \node[kotak, text width=5cm] (dh) {\textit{IT Division Head}\Afi Ganafi};
-  \node[kotak, text width=5cm, below=of dh] (dept) {\textit{Department Head}\textit{IT Planning \& Infrastructure}\Risma Ridwan};
+  \node[kotak, text width=5cm] (dh) {\textit{IT Division Head}\\Afi Ganafi};
+  \node[kotak, text width=5cm, below=of dh] (dept) {\textit{Department Head}\\\textit{IT Planning \& Infrastructure}\\Risma Ridwan};
   \coordinate[below=0.5cm of dept] (mid);
-  \node[kotak, text width=4.2cm, below left=1cm and -1.6cm of dept] (pl) {Pembimbing lapangan\Rachmat Firdaus};
-  \node[kotak, text width=4.2cm, below right=1cm and -1.6cm of dept] (mt) {Mentor\Attaf Riski};
-  \node[data, text width=5cm, below=2.6cm of dept, fill=orange!25] (me) {\textit{Student Program}\Penulis};
+  \node[kotak, text width=4.2cm, below left=1cm and -1.6cm of dept] (pl) {Pembimbing lapangan\\Rachmat Firdaus};
+  \node[kotak, text width=4.2cm, below right=1cm and -1.6cm of dept] (mt) {Mentor\\Attaf Riski};
+  \node[data, text width=5cm, below=2.6cm of dept, fill=orange!25] (me) {\textit{Student Program}\\Penulis};
   \draw[panah] (dh) -- (dept);
   \draw[panah] (dept) -| (pl);
   \draw[panah] (dept) -| (mt);
@@ -56,23 +56,25 @@ Penulis mengikuti program kerja praktik sebagai \textit{Student Program} di ling
 \label{fig:struktur}
 \end{figure}
 
-Dalam pelaksanaannya, penulis berkoordinasi dengan pembimbing lapangan, mentor, dan anggota tim. Penugasan datang dalam bentuk arahan langsung maupun dokumen tugas, misalnya penugasan penyusunan draf IRP yang menjelaskan tujuan, cakupan, dan tenggat waktunya. Hasil pekerjaan kemudian dilaporkan secara berkala untuk mendapat masukan sebelum dikembangkan lebih lanjut.
+Tugas diberikan melalui arahan langsung atau dokumen tertulis. Penugasan draf IRP, misalnya, sudah memuat tujuan, cakupan, bentuk keluaran, dan tenggatnya, sehingga penulis tahu sejak awal apa yang harus diselesaikan. Setelah ada hasil, penulis melaporkannya kepada mentor atau tim untuk mendapat masukan.
 
 \section{Unit Kerja}
 \label{sec:unit-kerja}
 
-Departemen \textit{IT Planning \& Infrastructure}, tempat penulis ditempatkan, berada di bawah Divisi Teknologi Informasi dan bertugas memastikan layanan teknologi informasi perusahaan tersedia dan aman digunakan. Berdasarkan pekerjaan yang penulis temui, tanggung jawab unit ini antara lain mencakup:
+Departemen \textit{IT Planning \& Infrastructure} merencanakan dan menjaga layanan teknologi informasi yang dipakai oleh HO dan \textit{job site}. Dari pekerjaan yang penulis temui, tanggung jawabnya antara lain:
 \begin{enumerate}
-    \item perencanaan dan pengelolaan infrastruktur, seperti jaringan, ruang server, dan layanan \textit{cloud};
-    \item keamanan informasi, termasuk penyusunan kebijakan, penanganan insiden, dan edukasi pengguna;
-    \item pengelolaan sistem serta data yang dipakai oleh HO dan \textit{job site}.
+    \item merencanakan dan mengelola infrastruktur, seperti jaringan, ruang server, dan layanan \textit{cloud};
+    \item menjaga keamanan informasi, termasuk menyusun kebijakan, menangani insiden, dan mengedukasi pengguna;
+    \item mengelola sistem dan data yang dipakai bersama oleh HO dan \textit{job site}.
 \end{enumerate}
 
-Ketiga tanggung jawab tersebut selaras dengan tiga bidang pekerjaan penulis pada Bab \ref{chap:judul-pekerjaan}.
+Pembagian ini sejalan dengan tiga bidang pekerjaan penulis, sehingga urutan pembahasan pada Bab \ref{chap:judul-pekerjaan} juga mengikutinya.
 
 \section{Lingkungan Kerja}
 \label{sec:lingkungan-kerja}
 
-Kerja praktik dilakukan di Gedung Graha Saptaindra, Jakarta, pada hari kerja pukul 08.00--16.00 WIB. Kehadiran dan kegiatan harian dicatat dalam laporan kehadiran bulanan yang ditandatangani oleh \textit{Department Head}.
+Penulis bekerja di Gedung Graha Saptaindra, Jakarta, pada hari kerja pukul 08.00--16.00 WIB. Kegiatan setiap hari dicatat dalam laporan kehadiran bulanan yang disetujui oleh \textit{Department Head}.
 
-Pekerjaan sehari-hari memadukan kerja mandiri dan diskusi. Kajian dokumen, penyusunan draf, dan uji coba umumnya dikerjakan sendiri, sedangkan arah pekerjaan dibahas bersama mentor dan tim. Selain itu, terdapat sesi laporan kemajuan kepada pimpinan unit, sehingga penulis perlu menyiapkan hasil kerja dalam bentuk yang mudah dipahami, bukan hanya benar secara teknis. Ekosistem yang digunakan perusahaan banyak bertumpu pada layanan Microsoft, seperti Azure, Entra ID, dan Defender, sehingga rancangan yang penulis buat berusaha memanfaatkan layanan yang sudah ada tersebut.
+Membaca acuan, menulis draf, dan melakukan uji coba umumnya dikerjakan sendiri, sedangkan arah pekerjaan dibahas bersama mentor dan tim. Pada waktu tertentu penulis juga menyampaikan laporan kemajuan kepada pimpinan. Untuk itu, penulis menyiapkan penjelasan yang dimulai dari masalah dan hasilnya, baru kemudian masuk ke detail teknis.
+
+Perusahaan banyak memakai layanan Microsoft, seperti Azure untuk \textit{cloud}, Entra ID untuk identitas, dan Defender untuk perlindungan perangkat. Kondisi ini memengaruhi rancangan penulis. Pada draf IRP, misalnya, langkah penanganan insiden ditulis dengan alat yang sudah tersedia agar tim tidak perlu menyiapkan alat baru.

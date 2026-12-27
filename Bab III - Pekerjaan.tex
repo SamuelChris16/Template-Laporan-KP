@@ -1,10 +1,14 @@
 \chapter{PEKERJAAN}
 \label{chap:judul-pekerjaan}
 
+Bab ini menguraikan pekerjaan penulis selama kerja praktik. Subbab \ref{sec:gambaran-umum} memberi gambaran umum dan linimasanya. Setelah itu, pekerjaan dibahas per bidang, yaitu infrastruktur (Subbab \ref{sec:infrastruktur}), keamanan informasi (Subbab \ref{sec:keamanan}), dan tata kelola data (Subbab \ref{sec:data}). Bagian terakhir membahas kolaborasi, kendala, dan etika kerja (Subbab \ref{sec:profesional}).
+
 \section{Gambaran Umum Pekerjaan}
 \label{sec:gambaran-umum}
 
-Pekerjaan selama kerja praktik terbagi ke dalam tiga bidang, yaitu infrastruktur, keamanan informasi, dan tata kelola data. Setiap bidang saling berhubungan satu sama lain. Infrastruktur menjadi jalur tempat data mengalir, keamanan informasi melindungi jalur dan datanya, lalu tata kelola data mengatur apa yang terjadi pada data tersebut dari awal sampai akhir. Hampir setiap pekerjaan dijalankan dengan pola yang sama, seperti pada Gambar \ref{fig:pola-kerja}. Penulis terlebih dahulu memahami kebutuhan dan kondisi yang ada, mempelajari standar atau dokumentasi acuan, menyusun rancangan atau melakukan uji coba, kemudian melaporkan hasilnya. Masukan yang diterima digunakan untuk memperbaiki hasil pada putaran berikutnya.
+Ketiga bidang pekerjaan saling terhubung. Infrastruktur menyediakan jalur yang dilewati data, keamanan informasi menjaga jalur dan datanya, sedangkan tata kelola data mengatur berapa lama data disimpan dan siapa yang bertanggung jawab atasnya. Karena itu, hasil satu pekerjaan sering dipakai pada pekerjaan lain. \textit{Switch} yang dikonfigurasi penulis, misalnya, dipantau dengan LibreNMS, lalu catatan kejadian dari LibreNMS diteruskan ke Wazuh.
+
+Cara kerjanya mengikuti pola pada Gambar \ref{fig:pola-kerja}. Penulis memahami kebutuhan terlebih dahulu, membaca standar atau dokumentasi yang relevan, menyusun rancangan atau melakukan percobaan, kemudian melaporkan hasilnya. Jika ada masukan, pekerjaan kembali ke tahap penyusunan atau pengujian.
 
 \begin{figure}[htbp]
 \centering
@@ -22,7 +26,7 @@ Pekerjaan selama kerja praktik terbagi ke dalam tiga bidang, yaitu infrastruktur
 \label{fig:pola-kerja}
 \end{figure}
 
-Secara kronologis, beberapa pekerjaan berlangsung bersamaan. Ringkasannya disajikan pada Tabel \ref{tab:linimasa}, sedangkan rincian kegiatan per minggu terdapat pada Lampiran \ref{lamp:kegiatan}.
+Beberapa pekerjaan dikerjakan pada minggu yang sama. Penyusunan IRP, misalnya, berjalan bersamaan dengan konfigurasi \textit{switch}. Tabel \ref{tab:linimasa} menunjukkan linimasa pekerjaan utama, sedangkan rincian mingguannya terdapat pada Lampiran \ref{lamp:kegiatan}.
 
 \begin{table}[htbp]
 \caption{Linimasa pekerjaan utama}
@@ -40,21 +44,27 @@ Secara kronologis, beberapa pekerjaan berlangsung bersamaan. Ringkasannya disaji
 \end{tabularx}
 \end{table}
 
+Agar mudah diikuti, setiap pekerjaan utama dijelaskan dengan urutan yang sama, yaitu kebutuhan, pelaksanaan, lalu hasil dan pembelajaran. Pekerjaan pendukung yang lebih singkat dijelaskan dalam satu uraian.
+
 \section{Infrastruktur Teknologi Informasi}
 \label{sec:infrastruktur}
 
-Bidang infrastruktur menjadi titik awal karena memberikan gambaran menyeluruh tentang lingkungan yang akan diamankan. Pekerjaan dimulai dari melihat jaringan secara keseluruhan, lalu masuk ke ruang server, perangkat \textit{switch}, dan cara memantaunya.
+Pembahasan infrastruktur dimulai dari gambaran jaringan antarlokasi, termasuk jaringan khusus untuk FMS di ADMO. Setelah itu, pembahasan menyempit ke ruang server, perangkat \textit{switch}, dan pemantauan perangkat tersebut.
 
 \subsection{Pemetaan Topologi Jaringan}
 \label{subsec:topologi}
 
-\subsubsection{Tujuan dan Proses}
+\subsubsection{Kebutuhan}
 
-Sebelum membahas perlindungan atau pemantauan, perlu diketahui terlebih dahulu bagaimana HO dan \textit{job site} saling terhubung. Penulis mendiskusikan kondisi jaringan bersama tim, menggambarkannya dalam bentuk diagram, kemudian merevisinya beberapa kali sampai alurnya sesuai. Diagram disusun dengan draw.io dan difinalkan pada awal Juli 2026.
+Sebelum mengamankan atau memantau jaringan, penulis perlu mengetahui bagaimana HO dan setiap \textit{job site} terhubung, perangkat apa saja yang dilewati, dan layanan apa yang bergantung pada sambungan itu. Diagram topologi dibuat untuk menjawab pertanyaan tersebut dalam satu gambar yang dapat dibaca bersama.
 
-\subsubsection{Hasil}
+\subsubsection{Pelaksanaan}
 
-Gambar \ref{fig:topologi} menunjukkan hasil pemetaan secara konseptual. Pola yang terlihat adalah setiap lokasi memiliki susunan dasar yang serupa, yaitu sambungan ISP\sg{ISP}, \textit{router} utama, \textit{firewall}, \textit{switch} utama, lalu \textit{access point} (AP)\sg{AP} yang melayani perangkat pengguna.
+Pemetaan dimulai pada 22 Juni 2026 dengan mendiskusikan kondisi jaringan bersama tim. Penulis menggambarkannya di draw.io, lalu merevisi alur dan komponennya sampai diagram difinalkan pada 6 Juli 2026.
+
+\subsubsection{Hasil dan Pembelajaran}
+
+Hasilnya adalah topologi konseptual pada Gambar \ref{fig:topologi}. Susunan dasar setiap lokasi serupa. Sambungan dari \textit{Internet Service Provider} (ISP)\sg{ISP} masuk ke \textit{router} utama, melewati \textit{firewall} dan \textit{switch} utama, kemudian sampai ke \textit{access point} (AP)\sg{AP} yang melayani perangkat pengguna.
 
 \begin{sidewaysfigure}
 \centering
@@ -63,30 +73,41 @@ Gambar \ref{fig:topologi} menunjukkan hasil pemetaan secara konseptual. Pola yan
 \label{fig:topologi}
 \end{sidewaysfigure}
 
-Beberapa hal penting dari topologi tersebut adalah sebagai berikut.
+Dari diagram tersebut, ada tiga hal yang perlu diperhatikan.
 \begin{enumerate}
-    \item HO (JAHO) menjadi penghubung utama. Akses ke sistem SAP\sg{SAP} dari \textit{job site} dilakukan melalui JAHO.
-    \item Semua lokasi dapat mengakses layanan \textit{cloud} secara langsung, sementara \textit{job site} tetap memiliki server lokal untuk penyimpanan.
-    \item Untuk komunikasi di area operasi, SERA menggunakan \textit{private} LTE\sg{LTE} (4G), sedangkan ADMO dan MACO menggunakan \textit{radio link}. Jalur ini mendukung layanan seperti \textit{dispatch}, pemantauan, dasbor, pelacakan, dan komunikasi.
+    \item Akses ke SAP\sg{SAP}, sistem yang dipakai untuk proses bisnis perusahaan, harus melewati JAHO terlebih dahulu. Gangguan pada sambungan menuju JAHO akan memengaruhi akses SAP dari \textit{job site}.
+    \item Setiap lokasi dapat mengakses layanan \textit{cloud} secara langsung. Meskipun demikian, \textit{job site} masih memiliki server lokal untuk penyimpanan.
+    \item Komunikasi lapangan di SERA menggunakan jaringan \textit{Long Term Evolution} (LTE)\sg{LTE} privat, sedangkan ADMO dan MACO menggunakan \textit{radio link}. Jalur ini dipakai antara lain untuk mengatur penugasan alat berat (\textit{dispatch}), pelacakan, pemantauan, dan komunikasi.
 \end{enumerate}
 
-Peta ini kemudian menjadi konteks untuk pekerjaan berikutnya. Ketergantungan \textit{job site} pada sambungan jaringan, misalnya, ikut dipertimbangkan saat mengevaluasi sistem pemantauan ruang server.
+Diagram ini dipakai kembali pada pekerjaan berikutnya. Saat mengkaji ruang server MACO, misalnya, penulis memperhitungkan bahwa pemantauan jarak jauh tidak akan berfungsi ketika sambungan \textit{job site} terputus.
+
+\subsection{Bahan Presentasi Jaringan Khusus FMS ADMO}
+\label{subsec:fms}
+
+FMS melacak posisi dan status alat berat, mengatur penugasan setiap unit, dan memantau kondisi mesinnya. Data dikirim dari alat ke server secara berkala dalam selang waktu yang singkat, sehingga sistem ini memerlukan jalur komunikasi yang stabil. Jika jalurnya terganggu, posisi alat yang dilihat petugas \textit{dispatch} tidak lagi sesuai dengan kondisi di lapangan.
+
+Atas kebutuhan itu, pada 21 Agustus 2026 penulis menyiapkan bahan presentasi tentang jaringan khusus (\textit{dedicated network}) untuk FMS di ADMO, yang komunikasi lapangannya menggunakan \textit{radio link}. Bahan tersebut telah selesai dan dipresentasikan.
+
+\isi{ISI: tanggal dan peserta presentasi, tujuannya, isi pokok yang Anda susun, serta hasil atau tindak lanjutnya. Hindari detail jaringan yang bersifat rahasia.}
 
 \subsection{Evaluasi Konfigurasi Ruang Server \textit{Command Center} MACO}
 \label{subsec:maco}
 
-\subsubsection{Latar dan Asumsi}
+\subsubsection{Kebutuhan}
 
-SIS merencanakan \textit{Command Center} di \textit{job site} MACO, yang salah satu bagiannya adalah ruang server. Penulis diminta mengkaji kelebihan dan kekurangan beberapa konfigurasi agar pilihan yang diambil tidak hanya didasarkan pada harga awal. Kajian memakai asumsi ruang sekitar 26 m$^2$, delapan rak, beban perangkat hingga 20 kW, kebutuhan pendinginan sekitar 16--20 kW, dan operasi tanpa henti. Kondisi lokasi di Kalimantan Tengah juga diperhitungkan, terutama kelembapan udara tropis dan jarak dari dukungan vendor.
+SIS merencanakan \textit{Command Center} di MACO, dan salah satu bagiannya adalah ruang server. Penulis diminta membandingkan beberapa konfigurasi supaya pilihannya tidak ditentukan oleh harga awal saja. Ruang yang tersedia berukuran 8,775 m $\times$ 3 m atau sekitar 26 m$^2$, dengan rencana delapan rak dan beban perangkat hingga 20 kW. Kebutuhan pendinginannya sekitar 16--20 kW, dan ruangan harus beroperasi tanpa henti.
 
-Tiga konfigurasi yang dibandingkan adalah:
+Lokasi ikut menentukan. MACO berada di Kalimantan Tengah yang beriklim lembap, sehingga komponen kelistrikan lebih mudah mengalami korosi. Teknisi di lokasi juga terbatas, dan kajian ini mengasumsikan dua orang. Konfigurasi yang bagus di atas kertas tetap akan merepotkan jika perawatannya memerlukan dukungan yang sulit dijangkau.
+
+\subsubsection{Pelaksanaan}
+
+Penulis menyusun tiga konfigurasi, lengkap dengan daftar komponen, perkiraan harga, dan tata letaknya (Gambar \ref{fig:layout-server}).
 \begin{enumerate}
-    \item \textbf{Konfigurasi A (konvensional)}, yaitu komponen dibeli terpisah dan dipantau secara manual oleh teknisi.
-    \item \textbf{Konfigurasi B (\textit{smart system} rakitan)}, yaitu komponen terintegrasi yang dirancang sendiri, dengan \textit{precision cooling}, sensor, sistem pemadam otomatis, dan perangkat lunak \textit{Data Center Infrastructure Management} (DCIM)\sg{DCIM}.
-    \item \textbf{Konfigurasi C (modul terintegrasi)}, yaitu Huawei FusionModule800 yang menyatukan rak, pendingin, daya, dan pemantauan dalam satu paket \autocite{huaweifusion}.
+    \item \textbf{Konfigurasi A (konvensional)}. Rak, pendingin, dan catu daya dibeli terpisah. Suhu dan beban listrik lebih banyak diperiksa secara manual, sedangkan kebakaran ditangani dengan alat pemadam manual.
+    \item \textbf{Konfigurasi B (\textit{smart system} rakitan)}. Komponennya dirakit sendiri, tetapi dihubungkan dengan sensor dan perangkat lunak \textit{Data Center Infrastructure Management} (DCIM)\sg{DCIM}. Pendinginnya dapat mengatur kelembapan, dan sistem pemadamnya bekerja otomatis.
+    \item \textbf{Konfigurasi C (modul terintegrasi)}. Rak, pendingin, daya, dan pemantauan tersedia dalam satu paket Huawei FusionModule800 \autocite{huaweifusion}.
 \end{enumerate}
-
-Susunan ketiganya ditunjukkan pada Gambar \ref{fig:layout-server}.
 
 \begin{figure}[htbp]
 \centering
@@ -109,9 +130,11 @@ Susunan ketiganya ditunjukkan pada Gambar \ref{fig:layout-server}.
 \label{fig:layout-server}
 \end{figure}
 
-\subsubsection{Perbandingan Biaya dan Risiko}
+Setiap konfigurasi dinilai dari investasi awal, kemampuan pemantauan, dan risikonya. Skor risiko diperoleh dengan mengalikan kemungkinan (1--5) dan dampak (1--5), lalu dikelompokkan menjadi rendah (1--6), sedang (7--12), dan tinggi (13--25). Sebagai contoh, pendingin yang gagal tanpa cadangan pada Konfigurasi A diberi nilai kemungkinan 4 dan dampak 5. Skornya 20, sehingga masuk kategori tinggi.
 
-Setiap konfigurasi dinilai dari kebutuhan investasi awal, kemampuan pemantauan, dan risikonya. Risiko diberi skor dengan mengalikan kemungkinan (1--5) dan dampak (1--5), kemudian dikelompokkan menjadi rendah (1--6), sedang (7--12), dan tinggi (13--25). Hasil ringkasnya disajikan pada Tabel \ref{tab:server}.
+\subsubsection{Hasil dan Pembelajaran}
+
+Ringkasan perbandingannya terdapat pada Tabel \ref{tab:server}.
 
 \begin{table}[htbp]
 \caption{Ringkasan perbandingan konfigurasi ruang server}
@@ -136,19 +159,18 @@ Perhatian utama & Pendingin tanpa cadangan dan panas berlebih terlambat diketahu
 \end{table}
 \sg{UPS}
 
-Perbandingan tersebut hanya mencakup investasi awal. Biaya listrik, perpanjangan lisensi, dan perawatan tahunan belum dihitung, sehingga total biaya kepemilikan ketiga konfigurasi belum dapat dibandingkan. Secara kualitatif, kajian mencatat konsumsi listrik Konfigurasi A tergolong tinggi, sedangkan Konfigurasi C memiliki \textit{Power Usage Effectiveness} (PUE)\sg{PUE} sekitar 1,35.
-\subsubsection{Rekomendasi}
+Konfigurasi A membutuhkan investasi paling kecil, tetapi kedua risiko tingginya berhubungan dengan suhu. Pendinginnya tidak memiliki cadangan, dan panas berlebih dapat terlambat diketahui karena alat pemantaunya bergantung pada Wi-Fi. Konfigurasi C paling cepat dipasang dan memiliki pendingin serta catu daya cadangan. Kelemahannya ada pada biaya dan perawatan, karena dukungan Huawei lebih banyak berada di Jakarta dan Surabaya, sedangkan suku cadangnya tidak dapat diganti dengan merek lain.
 
-Konfigurasi A memang paling murah, tetapi memiliki dua risiko tinggi yang keduanya menyangkut suhu, sesuatu yang kritis untuk ruang server yang beroperasi tanpa henti. Konfigurasi C menawarkan paket yang rapi, tetapi biayanya paling besar dan perbaikannya sangat bergantung pada satu vendor, sementara dukungan di lokasi tambang terbatas. Penulis merekomendasikan \textbf{Konfigurasi B} karena tidak memiliki risiko pada tingkat tinggi, biayanya berada di tengah, dan komponennya lebih leluasa untuk dirawat serta dikembangkan.
+Berdasarkan perbandingan itu, penulis merekomendasikan \textbf{Konfigurasi B}. Konfigurasi ini tidak memiliki risiko tinggi, biayanya berada di tengah, dan komponennya lebih mudah dirawat atau ditingkatkan. Ada beberapa syarat yang perlu dipenuhi. Integrasinya diperkirakan memakan waktu satu sampai dua bulan dan harus diuji dengan baik, teknisi perlu dilatih, dan ketergantungan pada satu \textit{Uninterruptible Power Supply} (UPS) perlu diantisipasi. DCIM yang dipilih juga berbasis \textit{cloud}, sehingga pemantauan jarak jauh terhenti ketika internet di lokasi terganggu.
 
-Rekomendasi tersebut disertai syarat. Integrasi perlu direncanakan dan diuji secara matang, teknisi di \textit{job site} perlu dilatih, dan ketergantungan DCIM pada jaringan serta penggunaan satu UPS harus diantisipasi. Keputusan akhir tetap berada pada perusahaan dengan mempertimbangkan penawaran vendor yang sebenarnya.
+Perbandingan ini masih terbatas pada investasi awal. Biaya listrik, lisensi tahunan, dan perawatan belum dihitung, padahal pengaruhnya terhadap biaya jangka panjang bisa besar. Konsumsi listrik Konfigurasi A, misalnya, tergolong tinggi, sedangkan Konfigurasi C memiliki \textit{Power Usage Effectiveness} (PUE)\sg{PUE} sekitar 1,35. Artinya, untuk setiap 1 kWh yang dipakai perangkat, seluruh ruangan memerlukan sekitar 1,35 kWh. Keputusan akhir tetap berada pada perusahaan setelah memperoleh penawaran resmi dari vendor.
 
 \subsection{Konfigurasi \textit{Switch} Aruba 6100}
 \label{subsec:switch}
 
-\subsubsection{Tujuan}
+\subsubsection{Kebutuhan}
 
-Jika topologi menggambarkan jaringan dari jauh, pekerjaan ini melihatnya dari dekat, yaitu pada perangkat yang membagi jalur untuk pengguna. Penulis mengonfigurasi \textit{switch} HPE Aruba Networking CX 6100 (JL679A), yang mendukung \textit{Power over Ethernet} (PoE)\sg{PoE} sehingga AP dapat memperoleh daya melalui kabel jaringan \autocite{aruba6100}. Perangkatnya ditunjukkan pada Gambar \ref{fig:aruba-perangkat}.
+Topologi pada Subbab \ref{subsec:topologi} menunjukkan bahwa seluruh AP terhubung ke jaringan melalui \textit{switch}. Untuk memahami cara kerjanya secara langsung, penulis mengonfigurasi HPE Aruba Networking CX 6100 tipe JL679A (Gambar \ref{fig:aruba-perangkat}). Perangkat ini mendukung \textit{Power over Ethernet} (PoE)\sg{PoE}, sehingga satu kabel jaringan dapat membawa data sekaligus daya untuk AP \autocite{aruba6100}.
 
 \begin{figure}[htbp]
 \centering
@@ -157,9 +179,9 @@ Jika topologi menggambarkan jaringan dari jauh, pekerjaan ini melihatnya dari de
 \label{fig:aruba-perangkat}
 \end{figure}
 
-\subsubsection{Rancangan dan Pelaksanaan}
+\subsubsection{Pelaksanaan}
 
-Lalu lintas jaringan dipisahkan dengan \textit{Virtual Local Area Network} (VLAN)\sg{VLAN} agar setiap jenis penggunaan memiliki jalurnya sendiri. Rancangannya dirangkum pada Tabel \ref{tab:vlan}.
+Konfigurasi awal dilakukan melalui \textit{Command Line Interface} (CLI)\sg{CLI} dengan sambungan serial. Penulis membagi lalu lintas ke dalam beberapa \textit{Virtual Local Area Network} (VLAN)\sg{VLAN}, yaitu jaringan logis yang terpisah meskipun memakai perangkat fisik yang sama. Pembagiannya terdapat pada Tabel \ref{tab:vlan}.
 
 \begin{table}[htbp]
 \caption{Rancangan VLAN dan \textit{port} pada percobaan}
@@ -176,7 +198,11 @@ Lalu lintas jaringan dipisahkan dengan \textit{Virtual Local Area Network} (VLAN
 \end{tabularx}
 \end{table}
 
-Konfigurasi dilakukan melalui baris perintah (CLI)\sg{CLI} dan diperiksa kembali melalui antarmuka web. Hasil pemeriksaan VLAN ditunjukkan pada Gambar \ref{fig:aruba-vlan}, sedangkan status PoE pada Gambar \ref{fig:aruba-poe}.
+Setiap VLAN memiliki alasan tersendiri. VLAN 20 dipakai oleh AP. Jika beberapa AP memakai nama jaringan Wi-Fi dan VLAN yang sama, pengguna dapat berpindah lantai tanpa menyambung ulang karena perangkatnya mencari AP terdekat. VLAN 50 dipisahkan untuk suara dan rapat daring, sebab layanan ini mudah terganggu ketika berebut jalur dengan lalu lintas lain. VLAN 99 dipakai untuk manajemen dan diberi alamat tetap. Jika alamatnya diperoleh dari \textit{Dynamic Host Configuration Protocol} (DHCP)\sg{DHCP}, alamat itu dapat berubah dan teknisi harus mencarinya kembali. Dua \textit{port} terakhir dijadikan \textit{trunk} agar semua VLAN dapat lewat dan jalur cadangan tersedia.
+
+\subsubsection{Hasil dan Pembelajaran}
+
+Konfigurasi diperiksa melalui CLI (Gambar \ref{fig:aruba-vlan}) dan antarmuka web. Antarmuka web juga menampilkan status PoE setiap \textit{port} (Gambar \ref{fig:aruba-poe}), sehingga terlihat \textit{port} mana yang sedang menyalurkan daya.
 
 \begin{figure}[htbp]
 \centering
@@ -192,18 +218,24 @@ Konfigurasi dilakukan melalui baris perintah (CLI)\sg{CLI} dan diperiksa kembali
 \label{fig:aruba-poe}
 \end{figure}
 
-Dari percobaan ini penulis memahami bahwa VLAN bukan sekadar pembagian nomor. Penentuan \textit{port} akses, \textit{trunk}, dan alamat manajemen memengaruhi kemudahan perawatan dan ketahanan jaringan. Untuk menggabungkan kapasitas beberapa \textit{port} sekaligus, diperlukan konfigurasi \textit{link aggregation} yang perlu diuji tersendiri sebelum dipakai.
+Pada saat pemeriksaan, hanya VLAN 99 yang berstatus \textit{up}. VLAN 20 dan 50 masih \textit{down} dengan keterangan \texttt{no\_member\_forwarding}, yang berarti belum ada \textit{port} anggotanya yang meneruskan lalu lintas. Pembagian \textit{port} sudah sesuai rancangan, tetapi pengujian dengan AP dan perangkat suara yang tersambung masih diperlukan.
+
+Hal penting yang penulis pelajari adalah perbedaan antara jalur cadangan dan penggabungan kapasitas. Dua \textit{port trunk} tidak otomatis menjadi satu jalur berkecepatan dua kali lipat. Penggabungan kapasitas memerlukan konfigurasi \textit{link aggregation}, dan konfigurasi tersebut perlu diuji tersendiri, termasuk perpindahan jalurnya ketika salah satu \textit{port} gagal.
 
 \subsection{Pemantauan Jaringan dengan LibreNMS}
 \label{subsec:librenms}
 
+\subsubsection{Kebutuhan}
+
+Setelah \textit{switch} berjalan, kondisinya perlu diketahui tanpa harus masuk ke perangkat satu per satu. Penulis mencoba LibreNMS, perangkat lunak sumber terbuka yang mengumpulkan data perangkat melalui \textit{Simple Network Management Protocol} (SNMP)\sg{SNMP} \autocite{librenms}. Dengan protokol ini, server pemantau dapat meminta data seperti suhu atau status \textit{port} dari perangkat secara berkala.
+
 \subsubsection{Pelaksanaan}
 
-Perangkat yang sudah dikonfigurasi perlu dipantau agar gangguan diketahui sebelum dilaporkan pengguna. Penulis memasang LibreNMS, perangkat lunak pemantauan jaringan sumber terbuka yang dapat mengumpulkan data perangkat melalui \textit{Simple Network Management Protocol} (SNMP)\sg{SNMP} \autocite{librenms}. Pemasangan dilakukan dengan Docker pada lingkungan percobaan, lalu \textit{switch} Aruba didaftarkan sebagai perangkat yang dipantau.
+LibreNMS dipasang dengan Docker pada pertengahan Juli 2026, kemudian \textit{switch} Aruba didaftarkan sebagai perangkat yang dipantau. Setelah datanya masuk, penulis menyusun dasbor, membuat aturan peringatan, dan menyimulasikan gangguan, misalnya ketika perangkat tidak dapat dijangkau atau status \textit{port} berubah. Peringatannya disambungkan ke bot Telegram, sehingga gangguan dapat diketahui tanpa membuka dasbor.
 
-\subsubsection{Hasil}
+\subsubsection{Hasil dan Pembelajaran}
 
-Dasbor yang dibuat menampilkan kondisi kesehatan perangkat, seperti suhu, daya PoE, penggunaan prosesor dan memori, serta status \textit{port} (Gambar \ref{fig:librenms}). Penulis juga menyimulasikan gangguan untuk memastikan peringatan muncul, misalnya ketika perangkat tidak dapat dijangkau atau status \textit{port} berubah. Notifikasi kemudian disambungkan ke bot Telegram agar peringatan sampai tanpa harus membuka dasbor terus-menerus.
+Dasbor pada Gambar \ref{fig:librenms} menampilkan suhu, daya PoE, penggunaan prosesor dan memori, serta status \textit{port} dalam satu halaman.
 
 \begin{figure}[htbp]
 \centering
@@ -212,48 +244,52 @@ Dasbor yang dibuat menampilkan kondisi kesehatan perangkat, seperti suhu, daya P
 \label{fig:librenms}
 \end{figure}
 
-LibreNMS menjawab pertanyaan apakah perangkat sedang sehat. Akan tetapi, alat ini tidak dirancang untuk menilai apakah suatu kejadian merupakan serangan. Oleh karena itu, catatan kejadian (\textit{syslog}) dari LibreNMS diteruskan ke Wazuh, yang menjadi salah satu pekerjaan pada bidang keamanan informasi berikut.
+LibreNMS dapat memberi tahu bahwa sebuah \textit{port} mati atau suhu perangkat naik, tetapi tidak menilai apakah kejadian itu bagian dari serangan. Untuk kebutuhan tersebut, penulis meneruskan catatan kejadian (\textit{syslog}) dari LibreNMS ke Wazuh, yang dibahas pada Subbab \ref{subsec:wazuh}.
 
-\subsection{Bahan Presentasi Jaringan Khusus FMS ADMO}
-\label{subsec:fms}
-
-\textit{Fleet Management System} (FMS)\sg{FMS} adalah sistem yang melacak posisi dan status alat berat, mengatur penugasan unit, serta memantau kondisi alat berdasarkan data yang dikirim secara berkala dari lapangan. Karena itu, FMS membutuhkan jalur komunikasi yang stabil. Seperti terlihat pada topologi, komunikasi lapangan di ADMO menggunakan \textit{radio link}.
-
-Pada 21 Agustus 2026, penulis menyiapkan bahan presentasi mengenai jaringan khusus (\textit{dedicated network}) untuk FMS di ADMO. Bahan tersebut telah selesai dan dipresentasikan.
-
-\isi{ISI: tanggal dan peserta presentasi, tujuannya, isi pokok yang Anda susun, serta hasil atau tindak lanjutnya. Hindari detail jaringan yang bersifat rahasia.}
 % =====================================================================
 \section{Keamanan Informasi}
 \label{sec:keamanan}
 
-Pekerjaan keamanan informasi disusun dari tingkat kebijakan sampai ke pengguna. SoA menentukan kontrol apa yang perlu ada, IRP menjelaskan tindakan ketika kontrol tersebut ditembus, Wazuh membantu mendeteksi kejadian, sedangkan kampanye kesadaran menyasar manusia sebagai pengguna sistem.
+Pekerjaan keamanan informasi dibahas mulai dari kebijakan sampai ke pengguna. SoA mencatat kontrol yang berlaku bagi perusahaan. IRP menjelaskan langkah yang diambil ketika terjadi insiden, sedangkan Wazuh membantu mendeteksinya. Bagian terakhir ditujukan bagi karyawan, yaitu kampanye keamanan siber dan panduan penggunaan AI.
 
 \subsection{Penyusunan \textit{Statement of Applicability} ISO/IEC 27001:2022}
 \label{subsec:soa}
 
-ISO/IEC 27001:2022 adalah standar untuk membangun \textit{Information Security Management System} (ISMS)\sg{ISMS}. Salah satu dokumen yang dipersyaratkan adalah SoA, yaitu daftar kontrol beserta keterangan apakah kontrol tersebut berlaku dan apa alasannya \autocite{iso27001}. Dengan kata lain, SoA menjadi jembatan antara persyaratan standar dan kondisi nyata organisasi.
+\subsubsection{Kebutuhan}
 
-Penulis membantu menyusun SoA berdasarkan lembar kerja di lingkungan grup, yang berisi 329 butir persyaratan kebijakan. Jumlahnya lebih banyak daripada 93 kontrol pada Annex A ISO/IEC 27001:2022 karena satu butir merupakan satu kalimat persyaratan kebijakan yang dipetakan ke klausul atau kontrol standar, sehingga satu kontrol dapat dirujuk oleh beberapa butir. Seluruh 93 kontrol Annex A dirujuk setidaknya oleh satu butir. Butir-butir tersebut dikelompokkan ke dalam beberapa domain, di antaranya:
+ISO/IEC 27001:2022 adalah standar untuk membangun \textit{Information Security Management System} (ISMS)\sg{ISMS}. Salah satu dokumen yang disyaratkan adalah SoA, yaitu daftar kontrol keamanan yang menyatakan apakah setiap kontrol berlaku bagi perusahaan beserta alasannya \autocite{iso27001}. Tanpa SoA, sulit mengetahui bagian mana dari standar yang wajib dipenuhi dan bagian mana yang tidak relevan.
+
+\subsubsection{Pelaksanaan}
+
+Penulis membantu mengisi SoA untuk SIS dengan lembar kerja yang disiapkan di tingkat grup. Lembar tersebut memuat 329 butir, jauh lebih banyak daripada 93 kontrol pada Annex A ISO/IEC 27001:2022. Penyebabnya, setiap butir adalah satu kalimat persyaratan dari kebijakan perusahaan yang kemudian dirujuk ke kontrol standar. Satu kontrol dapat muncul pada beberapa butir, dan seluruh 93 kontrol dirujuk setidaknya satu kali. Butir-butir itu mencakup bidang berikut:
 \begin{enumerate}
     \item tata kelola, pengelolaan aset informasi, dan pelindungan data;
     \item sumber daya manusia dan pengendalian akses;
     \item infrastruktur, \textit{endpoint}, dan \textit{cloud};
     \item keamanan fisik dan media;
-    \item pengembangan perangkat lunak, manajemen insiden, AI, serta kelangsungan bisnis.
+    \item pengembangan perangkat lunak, manajemen insiden, AI, kelangsungan bisnis, serta kepatuhan.
 \end{enumerate}
 
-Untuk setiap butir, penulis memahami maksud kontrolnya, menentukan keberlakuannya bagi organisasi, lalu menuliskan alasannya. Tantangan utamanya adalah menerjemahkan kalimat standar yang umum menjadi alasan yang sesuai dengan konteks perusahaan. Hasilnya, 326 dari 329 butir dinyatakan berlaku dan tidak ada butir yang dinyatakan tidak berlaku. Tiga butir, yaitu GOV-11, GOV-15, dan GOV-18, belum memiliki status keberlakuan. Alasan keberlakuan juga masih perlu dilengkapi pada GOV-11, GOV-15, dan GOV-16. \isi{ISI: alasan mengapa tidak ada butir yang dikecualikan.} Status penerapan setiap kontrol belum dinilai pada tahap ini, sehingga SoA tersebut belum dapat dibaca sebagai bukti bahwa kontrol sudah berjalan.
+Pada setiap butir, penulis membaca persyaratannya, menentukan apakah persyaratan itu berlaku bagi SIS, lalu menuliskan alasannya. Bagian yang paling banyak memerlukan pertimbangan adalah alasan. Kalimat standar ditulis untuk semua jenis organisasi, sedangkan alasan di SoA harus menjelaskan hubungannya dengan kegiatan SIS. Persyaratan tentang cadangan sistem (A.8.14), misalnya, dikaitkan dengan kebutuhan sistem pendukung tambang untuk segera pulih setelah gangguan.
+
+\subsubsection{Hasil dan Pembelajaran}
+
+Dari 329 butir, 326 dinyatakan berlaku dan tidak ada yang dinyatakan tidak berlaku. Tiga butir belum memiliki status, dan beberapa alasan masih perlu dilengkapi. \isi{ISI: alasan mengapa tidak ada butir yang dikecualikan.}
+
+Status penerapan setiap kontrol belum dinilai pada tahap ini. Dengan demikian, SoA baru menunjukkan kontrol yang seharusnya ada, belum membuktikan bahwa kontrol itu sudah berjalan. Perbedaan ini penting agar pembaca SoA tidak menganggap semua persyaratan sudah terpenuhi.
 
 \subsection{Penyusunan \textit{Cyber Incident Response Plan}}
 \label{subsec:irp}
 
-\subsubsection{Latar Belakang dan Penugasan}
+\subsubsection{Kebutuhan}
 
-Kontrol yang baik tetap tidak menjamin insiden tidak terjadi. Ketika insiden terjadi, tim perlu tahu siapa melakukan apa, dalam urutan apa. Saat itu sudah ada IRP yang khusus untuk FMS di ADMO, yang disusun oleh Bapak Abdillahis Sajidiin. Penulis mendapat tugas dari mentor untuk memperluasnya menjadi draf IRP umum yang mencakup email, identitas, \textit{endpoint}, server, jaringan, dan data. Draf diminta bersifat operasional, memuat paling banyak enam jenis insiden utama, serta dilengkapi \textit{playbook}.
+Kontrol yang baik tetap tidak menjamin insiden tidak terjadi. Ketika insiden muncul, tim harus tahu siapa yang bertindak, apa yang dilakukan lebih dulu, dan kapan masalahnya perlu dilaporkan ke tingkat yang lebih tinggi. SIS sudah memiliki IRP khusus untuk FMS di ADMO yang disusun oleh Bapak Abdillahis Sajidiin. Dari dokumen itu, mentor menugaskan penulis membuat versi umum yang juga mencakup email, identitas, \textit{endpoint}, server, jaringan, dan data.
 
-\subsubsection{Acuan dan Struktur}
+Penugasannya cukup spesifik. Draf harus dapat langsung diikuti oleh tim, membahas paling banyak enam jenis insiden, dan memuat \textit{playbook}, yaitu urutan langkah penanganan untuk satu jenis insiden. Setiap \textit{playbook} disusun dari validasi, penahanan dampak (\textit{containment}), perbaikan (\textit{remediation}), sampai eskalasi.
 
-Draf disusun dengan merujuk pada NIST SP 800-61, ISO/IEC 27035, ISO/IEC 27001, SNI IEC 62443 untuk lingkungan operasional, serta Undang-Undang Pelindungan Data Pribadi (PDP)\sg{PDP} \autocite{iso27035,uupdp}. Penanganan insiden dibagi menjadi lima tahap seperti pada Gambar \ref{fig:irp}.
+\subsubsection{Pelaksanaan}
+
+Penulis memakai struktur IRP FMS ADMO sebagai dasar, lalu merujuk pada NIST SP 800-61, ISO/IEC 27035, ISO/IEC 27001, SNI IEC 62443 untuk sistem operasional, serta Undang-Undang Pelindungan Data Pribadi (PDP)\sg{PDP} \autocite{iso27035,uupdp}. Penanganan insiden dibagi menjadi lima tahap seperti pada Gambar \ref{fig:irp}. Hasil evaluasi pada tahap kelima dipakai untuk memperbaiki persiapan berikutnya.
 
 \begin{figure}[htbp]
 \centering
@@ -270,7 +306,7 @@ Draf disusun dengan merujuk pada NIST SP 800-61, ISO/IEC 27035, ISO/IEC 27001, S
 \label{fig:irp}
 \end{figure}
 
-Jenis insiden utama yang dibahas meliputi \textit{phishing}, \textit{malware} atau \textit{ransomware}, \textit{login} mencurigakan, pengambilalihan akun, kebocoran data, dan akses tidak sah. Tingkat keparahan dibagi menjadi empat seperti pada Tabel \ref{tab:severity}. Contoh pada tabel menggunakan kasus \textit{phishing} agar perbedaannya mudah dipahami.
+Enam jenis insiden yang dibahas adalah \textit{phishing}, \textit{malware} atau \textit{ransomware}, \textit{login} mencurigakan, pengambilalihan akun, kebocoran data, dan akses tidak sah. Setiap insiden kemudian diberi tingkat keparahan. Tabel \ref{tab:severity} menunjukkan keempat tingkat tersebut dengan contoh kasus \textit{phishing}.
 
 \begin{table}[htbp]
 \caption{Tingkat keparahan insiden dan contoh pada kasus \textit{phishing}}
@@ -287,9 +323,9 @@ Kritis & Berdampak besar pada operasional, data, atau akun administrator & Seran
 \end{tabularx}
 \end{table}
 
-Untuk insiden tingkat tinggi dan kritis, \textit{Cyber Incident Response Team} (CIRT)\sg{CIRT} dirancang menerima notifikasi dalam waktu kurang dari 30 menit. \textit{Playbook} membedakan langkah yang dapat dijalankan otomatis, langkah manual, langkah bersyarat, dan langkah yang memerlukan persetujuan. Setiap langkah dipetakan ke alat yang relevan, misalnya Microsoft Sentinel untuk peringatan, Microsoft Defender untuk \textit{endpoint} dan email, serta Entra ID untuk identitas. Pembagian ini membantu tim \textit{helpdesk} dan \textit{Security Operations Center} (SOC)\sg{SOC} melakukan pemeriksaan awal tanpa harus menebak langkah berikutnya.
+Tingkat keparahan menentukan siapa yang turun tangan. Pada tingkat tinggi dan kritis, \textit{Cyber Incident Response Team} (CIRT)\sg{CIRT} harus menerima pemberitahuan dalam waktu kurang dari 30 menit. Pada tingkat yang lebih rendah, pemeriksaan awal dapat dilakukan oleh \textit{helpdesk} atau \textit{Security Operations Center} (SOC)\sg{SOC}.
 
-Sebagai contoh, Gambar \ref{fig:irp-phishing} menunjukkan alur penentuan tingkat keparahan untuk \textit{phishing}. Alur ini masih memiliki celah, yaitu belum mengatur kasus ketika jumlah penerima berada pada rentang 5 sampai 10 pengguna, sehingga perlu dilengkapi pada revisi berikutnya.
+\textit{Playbook} \textit{phishing} dapat menggambarkan cara kerja draf ini. Setelah laporan masuk, petugas membuka insiden di Microsoft Sentinel dan memeriksa siapa saja yang menerima email yang sama. Jika ada pengguna yang sudah terpancing, misalnya memasukkan kata sandinya, penanganan beralih ke \textit{playbook} pengambilalihan akun. Jika tidak, email ditarik dari semua penerima melalui Microsoft Defender, kemudian domain dan tautannya diblokir. Setiap langkah ditandai sebagai otomatis, manual, bersyarat, atau memerlukan persetujuan, sehingga petugas tahu kapan ia boleh melanjutkan sendiri. Penentuan tingkat keparahannya mengikuti alur pada Gambar \ref{fig:irp-phishing}.
 
 \begin{figure}[htbp]
 \centering
@@ -314,18 +350,22 @@ Sebagai contoh, Gambar \ref{fig:irp-phishing} menunjukkan alur penentuan tingkat
 \label{fig:irp-phishing}
 \end{figure}
 
-\subsubsection{Proses Perbaikan dan Hasil}
+\subsubsection{Hasil dan Pembelajaran}
 
-Draf tidak selesai dalam sekali tulis. Penulis memperbaikinya dari versi 1.0 sampai 1.3, antara lain dengan merapikan format dan memperjelas alur keputusan. Kemajuannya disampaikan kepada tim pada 5 Agustus 2026, kemudian draf difinalkan pada 19--24 Agustus 2026 dengan versi 1.3 sebagai versi terakhir. Hasil akhirnya adalah draf IRP yang siap ditinjau, lengkap dengan klasifikasi insiden, \textit{playbook}, alur eskalasi, dan metrik evaluasi seperti waktu deteksi dan waktu respons. Draf tersebut belum disahkan dan belum diuji lewat simulasi.
+Draf ini diperbaiki dari versi 1.0 sampai 1.3, antara lain pada format dan alur keputusannya. Penulis menyampaikan kemajuannya kepada tim pada 5 Agustus 2026, kemudian memfinalkannya pada 19--24 Agustus 2026 dengan versi 1.3 sebagai versi terakhir. Isinya mencakup klasifikasi insiden, \textit{playbook}, alur eskalasi, serta ukuran evaluasi seperti waktu yang diperlukan untuk mendeteksi dan merespons insiden.
 
-Sebagai catatan pengembangan, NIST telah menerbitkan SP 800-61 Revisi 3 pada April 2025 yang menyelaraskan respons insiden dengan \textit{Cybersecurity Framework} 2.0 \autocite{nist80061r3}. Draf IRP sebaiknya diselaraskan dengan revisi tersebut sebelum disahkan.
+Draf masih memiliki tiga kekurangan. Pertama, alur \textit{phishing} belum mengatur kasus dengan 5 sampai 10 penerima, padahal kasus seperti ini mungkin terjadi. Kedua, draf belum disahkan dan belum diuji melalui simulasi. Ketiga, NIST telah menerbitkan SP 800-61 Revisi 3 pada April 2025 yang disesuaikan dengan \textit{Cybersecurity Framework} 2.0 \autocite{nist80061r3}, sehingga acuannya perlu diperbarui sebelum draf disahkan.
 
 \subsection{Uji Coba Wazuh sebagai SIEM dan XDR}
 \label{subsec:wazuh}
 
-\subsubsection{Arsitektur dan Pemasangan}
+\subsubsection{Kebutuhan}
 
-IRP membutuhkan sumber deteksi. Penulis mencoba Wazuh, platform keamanan sumber terbuka yang menggabungkan fungsi \textit{Security Information and Event Management} (SIEM)\sg{SIEM} dan \textit{Extended Detection and Response} (XDR)\sg{XDR} \autocite{wazuh}. Komponennya terdiri atas \textit{agent} yang dipasang pada perangkat, \textit{server} yang menganalisis kejadian, \textit{indexer} yang menyimpan data, dan \textit{dashboard} untuk visualisasi (Gambar \ref{fig:wazuh-arsitektur}).
+IRP baru dapat dijalankan setelah insiden diketahui. Pada perusahaan dengan banyak perangkat, tanda-tandanya tersebar di catatan masing-masing perangkat dan sulit diperiksa satu per satu. Untuk mempelajari cara mengumpulkannya, penulis mencoba Wazuh, platform sumber terbuka yang menggabungkan \textit{Security Information and Event Management} (SIEM)\sg{SIEM} dan \textit{Extended Detection and Response} (XDR)\sg{XDR} \autocite{wazuh}. SIEM mengumpulkan dan menganalisis catatan dari banyak sumber, sedangkan XDR memperluas deteksi dan respons sampai ke perangkat pengguna.
+
+\subsubsection{Pelaksanaan}
+
+Wazuh terdiri atas empat komponen, seperti terlihat pada Gambar \ref{fig:wazuh-arsitektur}. \textit{Agent} dipasang di setiap perangkat dan mengirimkan data ke \textit{server}. \textit{Server} mencocokkan data itu dengan aturan deteksi, \textit{indexer} menyimpannya agar mudah dicari, dan \textit{dashboard} menampilkannya kepada pengguna.
 
 \begin{figure}[htbp]
 \centering
@@ -334,11 +374,21 @@ IRP membutuhkan sumber deteksi. Penulis mencoba Wazuh, platform keamanan sumber 
 \label{fig:wazuh-arsitektur}
 \end{figure}
 
-Untuk percobaan, komponen pusat dijalankan dengan Docker dalam susunan \textit{single-node}, lalu \textit{agent} dipasang pada perangkat uji dan mesin virtual yang digunakan untuk menyimulasikan lalu lintas.
+Komponen pusatnya dijalankan dengan Docker dalam susunan \textit{single-node}. Susunan ini dipilih karena lebih cepat dipasang dan hemat ruang, serta sudah cukup untuk menguji fungsinya. \textit{Agent} dipasang pada perangkat uji dan mesin virtual, lalu lalu lintas jaringan disimulasikan agar ada kejadian yang tercatat.
 
-\subsubsection{Pengujian}
+Fitur yang dicoba meliputi:
+\begin{enumerate}
+    \item penilaian konfigurasi perangkat terhadap acuan CIS;
+    \item pemantauan perubahan berkas;
+    \item deteksi kerentanan perangkat lunak;
+    \item penelusuran ancaman (\textit{threat hunting}) dan pemetaan kejadian ke teknik serangan pada MITRE ATT\&CK.
+\end{enumerate}
 
-Pengujian dilakukan secara bertahap, mencakup penilaian konfigurasi perangkat terhadap acuan CIS, pemantauan integritas berkas, deteksi kerentanan, penelusuran ancaman (\textit{threat hunting}), dan pemetaan kejadian ke MITRE ATT\&CK. Penulis juga mengintegrasikan \textit{syslog} dari LibreNMS dan layanan VirusTotal, menyesuaikan dasbor, serta menguji peringatan yang diteruskan ke Telegram. Contoh dasbor ditunjukkan pada Gambar \ref{fig:wazuh-mitre} dan \ref{fig:wazuh-threat}.
+Penulis juga menghubungkan \textit{syslog} dari LibreNMS dan layanan VirusTotal, menyusun dasbor sendiri, serta menguji peringatan yang dikirim ke Telegram.
+
+\subsubsection{Hasil dan Pembelajaran}
+
+Kejadian dari beberapa sumber berhasil dikumpulkan dan ditampilkan pada satu dasbor. Gambar \ref{fig:wazuh-mitre} menunjukkan kejadian yang dipetakan ke MITRE ATT\&CK, sedangkan Gambar \ref{fig:wazuh-threat} merangkum hasil \textit{threat hunting}.
 
 \begin{figure}[htbp]
 \centering
@@ -354,14 +404,12 @@ Pengujian dilakukan secara bertahap, mencakup penilaian konfigurasi perangkat te
 \label{fig:wazuh-threat}
 \end{figure}
 
-\subsubsection{Hasil dan Pembelajaran}
-
-Percobaan menunjukkan bahwa kejadian dari beberapa sumber dapat dikumpulkan dalam satu tempat dan diteruskan sebagai notifikasi. Penulis juga belajar bahwa memasang alat hanyalah langkah awal. Peringatan yang muncul perlu dipilah berdasarkan tingkat kepentingannya, dan di sinilah klasifikasi pada IRP berperan. Sebelum dipakai pada lingkungan produksi, masih diperlukan penyesuaian aturan deteksi, perencanaan kapasitas, dan pengamanan instalasi.
+Dari percobaan ini terlihat bahwa jumlah peringatan yang masuk bisa banyak, sedangkan tidak semuanya perlu ditangani segera. Tingkat keparahan pada IRP dapat membantu tim menentukan mana yang didahulukan. Sebelum dipakai di lingkungan produksi, aturan deteksinya masih perlu disesuaikan, kapasitas penyimpanannya dihitung, dan instalasinya diamankan.
 
 \subsection{Kampanye Kesadaran Keamanan Siber}
 \label{subsec:awareness}
 
-Banyak insiden berawal dari tindakan pengguna, seperti mengeklik tautan palsu. Penulis membantu perencanaan kampanye kesadaran keamanan siber triwulan ketiga bertajuk \textit{SIS Cyber Shield}, yang dikoordinasikan oleh mentor. Kampanye disusun bertahap dari pengenalan ancaman, pendalaman materi, penguatan kebiasaan, sampai simulasi serangan. Tema bulanannya ditunjukkan pada Tabel \ref{tab:tema}.
+Alat deteksi tidak banyak membantu jika pengguna terus mengeklik tautan palsu. Karena itu, SIS merencanakan kampanye keamanan siber bertajuk \textit{SIS Cyber Shield} untuk seluruh karyawan, yang dikoordinasikan oleh mentor. Penulis membantu perencanaannya sejak akhir Juni. Kampanye dimulai dengan pengenalan ancaman, dilanjutkan dengan edukasi dan penguatan kebiasaan, lalu ditutup dengan simulasi serangan. Setiap bulan memiliki tema sendiri seperti pada Tabel \ref{tab:tema}.
 
 \begin{table}[htbp]
 \caption{Rencana tema bulanan kampanye kesadaran keamanan siber 2026}
@@ -380,7 +428,7 @@ Desember & \textit{Phishing} akhir tahun dan rangkuman\\
 \end{tabularx}
 \end{table}
 
-Kontribusi penulis meliputi penyiapan materi email massal, poster, dan skenario ancaman, termasuk merevisi poster kewaspadaan \textit{phishing}. Rencana kampanye juga memuat target pengukuran, seperti tingkat email dibuka, kehadiran pelatihan, penurunan klik pada simulasi \textit{phishing}, dan kenaikan nilai tes. Hasil pengukurannya berada di luar periode kerja praktik, sehingga tidak dibahas dalam laporan ini.
+Penulis menyiapkan materi email massal, poster, dan skenario ancaman, termasuk merevisi poster \textit{phishing} (Gambar \ref{fig:poster-awareness}). Rencana kampanye juga menetapkan ukuran keberhasilan, seperti persentase email yang dibuka, kehadiran pelatihan, kenaikan nilai tes, dan penurunan jumlah pengguna yang mengeklik tautan pada simulasi \textit{phishing}. Karena pengukurannya dilakukan setelah kerja praktik selesai, hasilnya tidak dibahas dalam laporan ini.
 
 \begin{figure}[htbp]
 \centering
@@ -392,7 +440,9 @@ Kontribusi penulis meliputi penyiapan materi email massal, poster, dan skenario 
 \subsection{Panduan Penggunaan AI yang Aman}
 \label{subsec:securing-ai}
 
-Salah satu risiko yang masuk dalam tema kampanye adalah penggunaan layanan AI publik untuk mengolah data perusahaan. Penulis mempelajari pemetaan pengamanan AI dari Microsoft, yang melihat pengamanan dalam tiga lapisan, yaitu penggunaan AI, aplikasi AI, dan platform AI. Lapisan yang paling dekat dengan karyawan adalah penggunaan, sehingga penulis menuangkannya menjadi poster sederhana berjudul ``Gerbang Pemeriksaan Sebelum Pakai AI'' (Gambar \ref{fig:poster-ai}).
+Tema bulan September membahas AI tidak resmi, yaitu layanan AI publik yang dipakai karyawan di luar layanan yang disediakan perusahaan. Risikonya muncul ketika data internal disalin ke layanan tersebut, karena perusahaan tidak lagi mengendalikan penyimpanan dan penggunaannya.
+
+Untuk memahami masalah ini, penulis mempelajari pemetaan pengamanan AI dari Microsoft yang membaginya ke dalam tiga lapisan, yaitu penggunaan AI, aplikasi AI, dan platform AI. Penulis memilih lapisan pertama karena paling dekat dengan kegiatan karyawan sehari-hari. Hasilnya adalah poster ``Gerbang Pemeriksaan Sebelum Pakai AI'' (Gambar \ref{fig:poster-ai}).
 
 \begin{figure}[htbp]
 \centering
@@ -401,20 +451,24 @@ Salah satu risiko yang masuk dalam tema kampanye adalah penggunaan layanan AI pu
 \label{fig:poster-ai}
 \end{figure}
 
-Pesan utamanya adalah mengutamakan AI resmi perusahaan. Jika terpaksa menggunakan AI publik, pengguna perlu membaca ketentuan privasinya, tidak memasukkan data internal atau rahasia, dan mematikan opsi penggunaan data untuk pelatihan bila tersedia. Format ini dipilih agar aturan yang cukup teknis dapat dipahami dalam sekali baca.
+Poster ini mengarahkan karyawan untuk memakai AI resmi perusahaan. Jika AI publik terpaksa digunakan, pengguna diminta membaca ketentuan privasinya, tidak memasukkan data internal atau rahasia, dan mematikan opsi pemakaian data untuk pelatihan model apabila tersedia. Bentuk poster dipilih supaya pesannya dapat dipahami tanpa membaca dokumen kebijakan yang panjang.
 
 % =====================================================================
 \section{Tata Kelola Data}
 \label{sec:data}
 
-Setelah jalur dan pengamanannya dibahas, pertanyaan berikutnya adalah bagaimana data itu sendiri dikelola. Data dari \textit{job site} dan HO terus bertambah. Tanpa aturan, data dapat terduplikasi, sulit ditelusuri, dan tidak jelas kapan harus diarsipkan atau dihapus.
+Data dari HO dan \textit{job site} terus bertambah. Tanpa aturan yang jelas, berkas yang sama dapat tersimpan di beberapa tempat, sumbernya sulit ditelusuri, dan data lama tetap menumpuk karena tidak ada yang berwenang menghapusnya. Subbab ini membahas draf aturan pengelolaannya, purwarupa untuk mencoba aturan tersebut, dan teknologi yang dapat mendukungnya.
 
 \subsection{Draf Kerangka \textit{Data Lifecycle Management}}
 \label{subsec:dlm}
 
-\subsubsection{Pendekatan}
+\subsubsection{Kebutuhan}
 
-Penulis mempelajari \textit{Data Management Body of Knowledge} dari DAMA (DAMA-DMBOK)\sg{DMBOK}, yang memandang data sebagai aset dengan siklus hidup dan memerlukan tata kelola di setiap tahapnya \autocite{dama2017}. Kerangka tersebut kemudian disederhanakan menjadi enam fase agar mudah diterapkan di JAHO maupun \textit{job site} (Gambar \ref{fig:dlm}). Aspek pelindungan data pribadi merujuk pada UU PDP \autocite{uupdp}.
+DLM mengatur data sejak direncanakan sampai dimusnahkan. Bagi SIS, aturan ini perlu menjawab pertanyaan yang sederhana, yaitu siapa pemilik suatu data, di mana data disimpan, berapa lama data dipertahankan, dan siapa yang menyetujui penghapusannya. Draf disusun untuk JAHO dan ketiga \textit{job site} agar aturannya seragam.
+
+\subsubsection{Pelaksanaan}
+
+Acuan utamanya adalah \textit{Data Management Body of Knowledge} dari DAMA (DAMA-DMBOK)\sg{DMBOK}, yang memandang data sebagai aset dan memerlukan tata kelola di setiap tahap hidupnya \autocite{dama2017}. Penulis menyederhanakannya menjadi enam fase seperti pada Gambar \ref{fig:dlm}. Untuk data karyawan dan mitra, draf merujuk pada Undang-Undang PDP \autocite{uupdp}.
 
 \begin{figure}[htbp]
 \centering
@@ -432,9 +486,7 @@ Penulis mempelajari \textit{Data Management Body of Knowledge} dari DAMA (DAMA-D
 \label{fig:dlm}
 \end{figure}
 
-\subsubsection{Peran dan Tanggung Jawab}
-
-Siklus tersebut hanya berjalan jika jelas siapa yang bertanggung jawab. Draf menetapkan empat peran, yaitu \textit{Data Owner} sebagai penentu kebijakan pada domainnya, \textit{Data Steward} sebagai penjaga kualitas sehari-hari, \textit{Data Custodian} dari fungsi TI sebagai pengelola sistem, dan \textit{Data User} sebagai pengguna. Pembagiannya dituliskan dalam matriks \textit{Responsible, Accountable, Consulted, Informed} (RACI)\sg{RACI} pada Tabel \ref{tab:raci}, dengan tambahan kolom \textit{Site} untuk unit di \textit{job site}. Saat menyusun laporan ini, baris \textit{Create/Obtain} dan \textit{Use \& Share}, yang pada draf DLM belum memiliki penanggung jawab akhir (A), ditetapkan pada \textit{Data Owner}. Draf DLM perlu diperbarui dengan cara yang sama.
+Selanjutnya, penulis menetapkan empat peran. \textit{Data Owner}, biasanya kepala departemen, menentukan kebijakan data di bidangnya. \textit{Data Steward} menjaga kualitas data sehari-hari, \textit{Data Custodian} dari bagian TI mengelola penyimpanan dan aksesnya, sedangkan \textit{Data User} memakai data sesuai aturan. Pembagian tugasnya ditulis dalam matriks \textit{Responsible, Accountable, Consulted, Informed} (RACI)\sg{RACI} pada Tabel \ref{tab:raci}. Huruf R menandai pelaksana, A penanggung jawab akhir, C pihak yang dimintai pendapat, dan I pihak yang diberi tahu. Kolom \textit{Site} mewakili unit di \textit{job site}.
 
 \begin{table}[htbp]
 \caption{Matriks RACI pengelolaan data lintas fase}
@@ -453,9 +505,13 @@ Siklus tersebut hanya berjalan jika jelas siapa yang bertanggung jawab. Draf men
 \end{tabularx}
 \end{table}
 
-\subsubsection{Klasifikasi, Retensi, dan Peta Jalan}
+Pada draf awal, fase \textit{Create/Obtain} dan \textit{Use \& Share} belum memiliki penanggung jawab akhir. Saat menyusun laporan ini, penulis menetapkan \textit{Data Owner} sebagai penanggung jawab pada kedua fase itu. Draf DLM perlu diperbarui dengan cara yang sama.
 
-Draf juga mengelompokkan data menurut bidang dan kepekaannya. Data operasional tambang, alat berat, dan infrastruktur bersifat internal. Data keselamatan dan lingkungan, atau \textit{Health, Safety, and Environment} (HSE)\sg{HSE}, bersifat internal yang sensitif. Data karyawan, penggajian, keuangan, dan pengadaan bersifat rahasia. Selanjutnya, diusulkan masa retensi awal, contohnya pada Tabel \ref{tab:retensi}.
+Data juga dikelompokkan menurut kepekaannya. Data produksi, alat berat, dan infrastruktur TI bersifat internal. Data keselamatan dan lingkungan, atau \textit{Health, Safety, and Environment} (HSE)\sg{HSE}, bersifat internal tetapi sensitif, sedangkan data karyawan, penggajian, keuangan, dan pengadaan bersifat rahasia.
+
+\subsubsection{Hasil dan Pembelajaran}
+
+Draf ini menghasilkan pembagian peran, klasifikasi data, dan usulan masa retensi. Contoh masa retensinya terdapat pada Tabel \ref{tab:retensi}.
 
 \begin{table}[htbp]
 \caption{Contoh usulan awal masa retensi data}
@@ -472,14 +528,22 @@ Log sistem TI & 6--12 bulan & Opsional\\
 \end{tabularx}
 \end{table}
 
-Angka tersebut adalah bahan diskusi, bukan ketentuan. Penetapannya perlu dibicarakan dengan bagian hukum, SDM, keuangan, dan HSE. Draf juga mengusulkan indikator seperti kelengkapan data minimal 95\% dan kepatuhan retensi 100\%, serta peta jalan yang dimulai dari penyusunan fondasi, uji coba terbatas, lalu penerapan bertahap ke seluruh lokasi mulai 2027. Kondisi tiap fase yang tercantum di draf masih berupa asumsi awal sehingga perlu diverifikasi kepada pemilik data.
+Angka pada tabel masih menjadi bahan diskusi. Penetapannya memerlukan pendapat bagian hukum, SDM, keuangan, dan HSE karena sebagian data tunduk pada peraturan yang berbeda. Draf juga mengusulkan ukuran keberhasilan, seperti kelengkapan data minimal 95\% dan kepatuhan retensi 100\%. Penerapannya dirancang bertahap, dimulai dari penetapan kebijakan dan pemilik data, dilanjutkan dengan uji coba di satu \textit{job site}, lalu diperluas ke lokasi lain pada tahun 2027.
 
-\subsection{Purwarupa Awal Sistem Rekomendasi Retensi Dokumen}
+Gambaran kondisi saat ini di dalam draf masih berupa asumsi. Pemilik data di setiap lokasi perlu memeriksanya, sebab aturan yang dibuat dari asumsi yang keliru akan sulit dijalankan.
+
+\subsection{Purwarupa Sistem Rekomendasi Retensi Dokumen}
 \label{subsec:sdlm}
 
-\subsubsection{Tujuan dan Alur}
+\subsubsection{Kebutuhan}
 
-Draf kebijakan menimbulkan pertanyaan praktis, yaitu bagaimana aturan retensi diterapkan pada ribuan dokumen. Untuk menjajakinya, penulis membuat purwarupa awal dengan Python yang memberi rekomendasi apakah sebuah dokumen perlu disimpan (\textit{keep}), diarsipkan (\textit{archive}), dihapus (\textit{delete}), atau ditinjau manusia (\textit{review}). Purwarupa ini hanya eksplorasi. Seluruh datanya tiruan, tidak tersambung dengan SAP, dan tidak menghapus berkas apa pun. Alurnya ditunjukkan pada Gambar \ref{fig:sdlm}.
+Aturan retensi mudah ditulis untuk satu dokumen, tetapi sulit diterapkan secara manual pada ribuan dokumen. Penulis membuat purwarupa dengan Python untuk melihat apakah aturan tersebut dapat dijalankan oleh program. Untuk setiap dokumen, program memberi salah satu dari empat rekomendasi, yaitu disimpan (\textit{keep}), diarsipkan (\textit{archive}), dihapus (\textit{delete}), atau ditinjau oleh manusia (\textit{review}).
+
+Purwarupa ini adalah eksplorasi. Seluruh datanya tiruan, programnya tidak tersambung ke SAP, dan tidak ada berkas yang benar-benar dihapus.
+
+\subsubsection{Pelaksanaan}
+
+Alur programnya terdapat pada Gambar \ref{fig:sdlm}. Data tiruan mencakup 16 jenis dokumen yang lazim di perusahaan tambang, misalnya faktur, laporan produksi, dan laporan insiden HSE, beserta riwayat aksesnya. Sebagian data sengaja dibuat bermasalah, seperti tanggal yang kosong dan nomor dokumen yang ganda, agar tahap validasi dapat diuji.
 
 \begin{figure}[htbp]
 \centering
@@ -498,9 +562,7 @@ Draf kebijakan menimbulkan pertanyaan praktis, yaitu bagaimana aturan retensi di
 \label{fig:sdlm}
 \end{figure}
 
-\subsubsection{Skor Risiko dan Aturan Keputusan}
-
-Setiap dokumen diberi skor 0--100 dari empat faktor pada Tabel \ref{tab:skor}. Skor 0--30 dikategorikan rendah, 31--60 sedang, 61--80 tinggi, dan 81--100 kritis.
+Setelah divalidasi, setiap dokumen diberi skor risiko 0--100 dari empat faktor pada Tabel \ref{tab:skor}. Skor 0--30 termasuk rendah, 31--60 sedang, 61--80 tinggi, dan 81--100 kritis. Dokumen \textit{Confidential} yang sudah dua tahun melewati masa retensi dan belum pernah diakses siapa pun, misalnya, memperoleh skor $30 + 20 + 20 + 0 = 70$, sehingga termasuk tinggi.
 
 \begin{table}[htbp]
 \caption{Komponen skor risiko dokumen pada purwarupa}
@@ -517,17 +579,15 @@ Jumlah pengakses & Minimal 10 pengguna 10, 3--9 pengguna 5, di bawah itu 0\\
 \end{tabularx}
 \end{table}
 
-Keputusan akhir mengikuti urutan pada Algoritma \ref{alg:lifecycle}. Dokumen yang sensitif tidak langsung dihapus, melainkan diarahkan untuk ditinjau oleh manusia.
+Rekomendasinya ditentukan melalui urutan aturan pada Algoritma \ref{alg:lifecycle}. Dokumen yang penting bagi bisnis selalu disimpan. Dokumen sensitif yang sudah melewati masa retensi tidak langsung dihapus, tetapi diteruskan kepada manusia untuk ditinjau. Potongan programnya terdapat pada Kode Program \ref{lst:lifecycle}.
 
 \input{algorithms/rekomendasi-lifecycle.tex}
 
-Potongan implementasi aturan tersebut dalam Python ditunjukkan pada Kode Program \ref{lst:lifecycle}.
-
 \input{listings/rekomendasi-lifecycle-python.tex}
 
-\subsubsection{Hasil Uji dengan Data Tiruan}
+\subsubsection{Hasil dan Pembelajaran}
 
-Data mentah berisi 6.036 baris. Tahap validasi membuang 36 baris duplikat sehingga tersisa 6.000 dokumen tiruan, lalu mengeluarkan 60 dokumen tanpa tanggal pembuatan. Sisanya, 5.940 dokumen, memperoleh rekomendasi seperti pada Tabel \ref{tab:rekomendasi}.
+Data mentah berisi 6.036 baris. Validasi membuang 36 baris ganda sehingga tersisa 6.000 dokumen, lalu mengeluarkan 60 dokumen yang tidak memiliki tanggal pembuatan. Sisanya sebanyak 5.940 dokumen mendapat rekomendasi seperti pada Tabel \ref{tab:rekomendasi}.
 
 \begin{table}[htbp]
 \caption{Distribusi rekomendasi pada data tiruan}
@@ -546,7 +606,7 @@ Total & 5.940 & 100\%\\
 \end{tabularx}
 \end{table}
 
-Angka tersebut hanya menunjukkan bahwa aturan dapat dijalankan secara konsisten, bukan menggambarkan kondisi data SIS. Hasilnya juga ditampilkan pada dasbor Streamlit (Gambar \ref{fig:dasbor-sdlm}), termasuk simulasi alur persetujuan.
+Hasil tersebut ditampilkan pada dasbor Streamlit (Gambar \ref{fig:dasbor-sdlm}), yang juga menyediakan simulasi persetujuan sebelum dokumen dihapus. Persentasenya tidak menggambarkan kondisi data SIS karena seluruh datanya tiruan. Yang dapat disimpulkan hanyalah bahwa aturannya dapat dijalankan secara konsisten oleh program.
 
 \begin{figure}[htbp]
 \centering
@@ -555,15 +615,25 @@ Angka tersebut hanya menunjukkan bahwa aturan dapat dijalankan secara konsisten,
 \label{fig:dasbor-sdlm}
 \end{figure}
 
+Percobaan ini juga menunjukkan ketergantungan pada kualitas data. Dokumen tanpa tanggal pembuatan tidak dapat dihitung umurnya, sehingga program tidak dapat memberi rekomendasi. Jika sistem serupa akan diterapkan, kelengkapan data dasar perlu dibereskan lebih dahulu.
+
 \subsection{Eksplorasi Layanan Microsoft Azure}
 \label{subsec:azure}
 
-Penerapan DLM memerlukan tempat penyimpanan dan pengolahan yang sesuai. Karena perusahaan sudah banyak memakai layanan Microsoft, penulis menjajaki beberapa layanan Azure, antara lain \textit{Virtual Machines}, \textit{Managed Disks}, \textit{SQL Managed Instance}, \textit{Synapse Analytics}, dan \textit{Blob Storage}. Setiap layanan memiliki peran berbeda. \textit{Virtual Machines} menyediakan komputer virtual tanpa perlu mengelola perangkat keras, \textit{SQL Managed Instance} memudahkan pemindahan basis data SQL Server karena pencadangan dan pembaruannya dikelola Microsoft, sedangkan \textit{Synapse Analytics} menggabungkan penarikan data, gudang data, dan analitik dalam satu layanan. Yang paling dekat dengan DLM adalah pengelolaan siklus hidup pada \textit{Blob Storage}, yaitu aturan otomatis untuk memindahkan data dari tingkat \textit{hot} ke \textit{cool} atau \textit{archive}, lalu menghapusnya setelah masa tertentu \autocite{azurelifecycle}. Dengan mekanisme ini, sebagian aturan retensi berpotensi diterjemahkan menjadi konfigurasi, selama kebijakannya sudah disepakati terlebih dahulu.
+DLM memerlukan tempat untuk menyimpan, mengarsipkan, dan mengolah data. Karena SIS sudah memakai layanan Microsoft, penulis mempelajari beberapa layanan Azure yang berkaitan dengan kebutuhan itu.
+\begin{enumerate}
+    \item \textit{Virtual Machines} menyediakan komputer virtual yang kapasitasnya dapat disesuaikan, sehingga perusahaan tidak perlu membeli server fisik. \textit{Managed Disks} menjadi media penyimpanannya.
+    \item \textit{SQL Managed Instance} menjalankan basis data SQL Server di \textit{cloud}. Pembaruan dan pencadangannya dikelola oleh Microsoft, sehingga basis data dari server lokal dapat dipindahkan tanpa banyak penyesuaian.
+    \item \textit{Synapse Analytics} menarik data dari berbagai sumber, menyimpannya secara terpusat, lalu mengolahnya untuk laporan atau analisis.
+    \item \textit{Blob Storage} menyimpan berkas dalam jumlah besar dengan beberapa tingkat biaya.
+\end{enumerate}
+
+\textit{Blob Storage} paling dekat dengan DLM karena memiliki fitur pengelolaan siklus hidup. Berkas yang jarang dibuka dapat dipindahkan otomatis dari tingkat \textit{hot} ke \textit{cool} atau \textit{archive} yang biaya simpannya lebih rendah, kemudian dihapus setelah masa tertentu \autocite{azurelifecycle}. Sebagian aturan pada draf DLM dapat dituangkan ke dalam fitur ini setelah masa retensinya disepakati.
 
 \subsection{Eksplorasi \textit{Digital Twin} dengan FIWARE}
 \label{subsec:digital-twin}
 
-Penulis juga mempelajari konsep \textit{digital twin}, yaitu representasi digital dari objek nyata yang diperbarui berdasarkan data. Percobaan memakai komponen FIWARE, dengan Orion Context Broker sebagai pengelola keadaan terkini suatu objek \autocite{fiware}. Susunannya ditunjukkan pada Gambar \ref{fig:fiware}.
+\textit{Digital twin} adalah tiruan digital dari objek nyata yang keadaannya diperbarui berdasarkan data dari objek tersebut. Di perusahaan tambang, objeknya dapat berupa alat berat atau area kerja. Untuk mempelajari konsepnya, penulis memakai FIWARE karena bersumber terbuka dan dapat dicoba tanpa menyentuh sistem perusahaan. Susunan percobaannya terdapat pada Gambar \ref{fig:fiware}.
 
 \begin{figure}[htbp]
 \centering
@@ -581,21 +651,28 @@ Penulis juga mempelajari konsep \textit{digital twin}, yaitu representasi digita
 \label{fig:fiware}
 \end{figure}
 
-Data tiruan dan pemicu manual dikirim untuk melihat perubahan keadaan objek, lalu riwayatnya divisualisasikan pada Grafana. Pekerjaan ini masih sebatas pembelajaran. Manfaat utamanya bagi penulis adalah memahami bahwa visualisasi yang berguna bergantung pada data yang tertata, sehingga sekali lagi kembali pada tata kelola data.
+IoT Agent menerima data dari perangkat dan mengubahnya ke format yang dikenali FIWARE. Orion Context Broker menyimpan keadaan terkini setiap objek di MongoDB \autocite{fiware}, sedangkan STH-Comet mencatat riwayatnya. Grafana kemudian menampilkan kedua jenis informasi itu dalam bentuk grafik. Karena tidak memakai sensor sungguhan, penulis mengirimkan data tiruan dan pemicu manual, lalu mengamati apakah keadaan objek ikut berubah.
+
+Percobaan ini masih sebatas pembelajaran. Grafiknya hanya dapat dibaca dengan benar jika nama objek, satuan, dan waktu pencatatannya seragam, sehingga kebutuhan akan tata kelola data muncul kembali pada tahap ini.
 
 % =====================================================================
-\section{Kolaborasi dan Komunikasi}
+\section{Kolaborasi, Kendala, dan Etika Kerja}
+\label{sec:profesional}
+
+Selain hasil teknis, kerja praktik juga menuntut kemampuan bekerja dengan orang lain, mengambil keputusan ketika menemui kendala, dan menjaga etika. Ketiganya dibahas pada bagian ini.
+
+\subsection{Kolaborasi dan Komunikasi}
 \label{sec:kolaborasi}
 
-Pekerjaan tidak dikerjakan sendirian. Arah tugas dibahas dengan mentor, dan hasilnya disampaikan kepada anggota tim serta pimpinan unit. Tabel \ref{tab:rapat} merangkum pertemuan yang tercatat pada laporan kehadiran.
+Arah pekerjaan dibahas bersama mentor, sedangkan hasilnya disampaikan kepada anggota tim dan pimpinan. Tabel \ref{tab:rapat} memuat pertemuan yang tercatat pada laporan kehadiran.
 
 \begin{table}[H]
 \caption{Pertemuan laporan kemajuan dan konsultasi}
 \label{tab:rapat}
 \begin{tabularx}{\textwidth}{@{}L{1.7cm} L{3.2cm} L{3.4cm} Y@{}}
-\toprow
+\toprule
 \textbf{Tanggal} & \textbf{Bersama} & \textbf{Materi} & \textbf{Masukan dan tindak lanjut}\\
-\midrow
+\midrule
 5 Agustus & Bapak Abdillahis Sajidiin, Mas Attaf Riski, Bapak Risky & Kemajuan IRP & \isi{ISI}\\
 11 Agustus & Bapak Afi Ganafi, Bapak Rachmat Firdaus & Laporan kemajuan dan gambaran implementasi Azure & \isi{ISI}\\
 14 Agustus & Mas Attaf Riski & Konsultasi \textit{digital twin} di SIS & \isi{ISI}\\
@@ -604,13 +681,12 @@ Pekerjaan tidak dikerjakan sendirian. Arah tugas dibahas dengan mentor, dan hasi
 \end{tabularx}
 \end{table}
 
-Contoh kerja sama terlihat pada penyusunan IRP. Mentor memberikan penugasan tertulis yang merinci cakupan dan keluaran yang diharapkan. IRP FMS ADMO dari Bapak Abdillahis Sajidiin menjadi dasar, sedangkan penulis menyusun perluasannya menjadi draf umum. Hasilnya kemudian dibahas bersama keduanya dan Bapak Risky pada 5 Agustus 2026.
+Penyusunan IRP dapat menjadi contoh. Mentor memberikan penugasan tertulis yang merinci cakupan dan keluarannya. Dokumen dasarnya adalah IRP FMS ADMO yang disusun oleh Bapak Abdillahis Sajidiin, sedangkan penulis menulis perluasannya menjadi draf umum. Kemajuan draf itu kemudian dibahas bersama keduanya dan Bapak Risky pada 5 Agustus 2026.
 
-% =====================================================================
-\section{Kendala dan Keputusan}
+\subsection{Kendala dan Keputusan}
 \label{sec:kendala}
 
-Tabel \ref{tab:kendala} merangkum kendala utama yang dihadapi dan cara menyikapinya.
+Setiap pekerjaan memiliki kendala yang berbeda. Sebagian berasal dari data yang belum tersedia, sebagian lagi dari perangkat atau lingkungan percobaan. Tabel \ref{tab:kendala} merangkum kendala utama dan keputusan yang diambil.
 
 \begin{longtable}{@{} L{2.8cm} L{5.2cm} L{4.9cm} @{}}
 \caption{Kendala dan cara mengatasinya per pekerjaan}\label{tab:kendala}\\
@@ -634,15 +710,14 @@ DLM dan purwarupa & Kondisi tiap lokasi dan masa retensi belum dikonfirmasi pemi
 Azure dan \textit{digital twin} & Konsep \textit{digital twin} yang dipelajari ditujukan untuk Azure, sedangkan percobaan memerlukan sarana yang bebas dicoba & Memakai FIWARE yang bersumber terbuka karena konsepnya serupa, dengan data tiruan\\
 \end{longtable}
 
-% =====================================================================
-\section{Sikap Profesional dan Etika Kerja}
+\subsection{Sikap Profesional dan Etika Kerja}
 \label{sec:etika}
 
-Pekerjaan di bidang keamanan dan data menuntut kehati-hatian, bukan hanya keterampilan teknis. Selama kerja praktik, penulis berusaha menjalankan hal berikut.
+Penulis menangani dokumen kebijakan, rancangan jaringan, dan rencana penanganan insiden yang tidak ditujukan untuk umum. Karena itu, ada beberapa hal yang dijaga selama kerja praktik.
 \begin{enumerate}
-    \item \textbf{Menjaga kerahasiaan.} Uji coba dilakukan pada lingkungan percobaan dengan data sampel atau tiruan, dan laporan ini tidak memuat alamat jaringan maupun isi dokumen rahasia.
-    \item \textbf{Jujur terhadap status hasil.} Draf disebut draf, asumsi ditandai sebagai asumsi, dan estimasi tidak disajikan sebagai keputusan.
-    \item \textbf{Berkomunikasi secara berkala.} Kemajuan dilaporkan kepada tim dan pimpinan unit, antara lain pada 5, 11, dan 26 Agustus 2026.
-    \item \textbf{Terbuka terhadap masukan.} Topologi, IRP, dan poster mengalami beberapa kali revisi.
-    \item \textbf{Bertanggung jawab saat belajar hal baru.} Untuk topik yang belum dikenal, penulis membaca dokumentasi resmi, mencoba sendiri, lalu berkonsultasi dengan mentor.
+    \item \textbf{Kerahasiaan.} Uji coba memakai lingkungan percobaan dengan data sampel atau tiruan. Alamat jaringan pada tangkapan layar disamarkan, dan isi dokumen rahasia tidak dimuat dalam laporan.
+    \item \textbf{Kejujuran tentang status pekerjaan.} Draf disebut sebagai draf, asumsi ditandai sebagai asumsi, dan perkiraan harga tidak disajikan sebagai penawaran resmi.
+    \item \textbf{Komunikasi berkala.} Kemajuan dilaporkan kepada tim dan pimpinan, antara lain pada 5, 11, dan 26 Agustus 2026.
+    \item \textbf{Keterbukaan terhadap masukan.} Topologi, IRP, dan poster direvisi lebih dari satu kali sebelum difinalkan.
+    \item \textbf{Tanggung jawab saat mempelajari hal baru.} Penulis membaca dokumentasi dan mencoba sendiri terlebih dahulu, kemudian berkonsultasi dengan mentor jika masih ada yang belum jelas.
 \end{enumerate}
