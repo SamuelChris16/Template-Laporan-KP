@@ -87,9 +87,16 @@ Diagram ini dipakai kembali pada pekerjaan berikutnya. Saat mengkaji ruang serve
 
 FMS melacak posisi dan status alat berat, mengatur penugasan setiap unit, dan memantau kondisi mesinnya. Data dikirim dari alat ke server secara berkala dalam selang waktu yang singkat, sehingga sistem ini memerlukan jalur komunikasi yang stabil. Jika jalurnya terganggu, posisi alat yang dilihat petugas \textit{dispatch} tidak lagi sesuai dengan kondisi di lapangan.
 
-Atas kebutuhan itu, pada 21 Agustus 2026 penulis menyiapkan bahan presentasi tentang jaringan khusus (\textit{dedicated network}) untuk FMS di ADMO, yang komunikasi lapangannya menggunakan \textit{radio link}. Bahan tersebut telah selesai dan dipresentasikan.
+Atas kebutuhan itu, penulis menyusun bahan presentasi tentang jaringan khusus (\textit{dedicated network}) untuk FMS di ADMO, yang komunikasi lapangannya menggunakan \textit{radio link}. Bahan tersebut dipresentasikan kepada Bapak Abdillahis Sajidiin pada 21 Agustus 2026. Gagasan utamanya adalah mengganti jaringan lama yang dipakai FMS dengan jaringan yang memang disediakan khusus untuk sistem tersebut.
 
-\isi{ISI: tanggal dan peserta presentasi, tujuannya, isi pokok yang Anda susun, serta hasil atau tindak lanjutnya. Hindari detail jaringan yang bersifat rahasia.}
+Penggantian jaringan ini ditujukan untuk memenuhi lima kebutuhan.
+\begin{enumerate}
+    \item \textbf{Efisiensi.} Kapasitas jaringan dapat direncanakan sesuai kebutuhan FMS karena tidak perlu dibagi dengan layanan lain.
+    \item \textbf{Keandalan.} Lalu lintas dari sistem lain tidak ikut membebani jalur FMS, sehingga pengiriman data lebih stabil.
+    \item \textbf{Ketersediaan.} Petugas \textit{dispatch} memerlukan FMS selama tambang beroperasi, sehingga jaringannya harus selalu dapat digunakan.
+    \item \textbf{Kecepatan akses.} Posisi dan status alat perlu tampil tanpa jeda yang berarti agar keputusan penugasan sesuai dengan kondisi lapangan.
+    \item \textbf{Keamanan.} FMS mengolah informasi operasional tambang. Jaringan yang terpisah membatasi pihak dan perangkat yang dapat menjangkaunya, meskipun pengaturan aksesnya tetap diperlukan.
+\end{enumerate}
 
 \subsection{Evaluasi Konfigurasi Ruang Server \textit{Command Center} MACO}
 \label{subsec:maco}
@@ -274,7 +281,9 @@ Pada setiap butir, penulis membaca persyaratannya, menentukan apakah persyaratan
 
 \subsubsection{Hasil dan Pembelajaran}
 
-Dari 329 butir, 326 dinyatakan berlaku dan tidak ada yang dinyatakan tidak berlaku. Tiga butir belum memiliki status, dan beberapa alasan masih perlu dilengkapi. \isi{ISI: alasan mengapa tidak ada butir yang dikecualikan.}
+Dari 329 butir, 326 dinyatakan berlaku dan tidak ada yang dinyatakan tidak berlaku. Tiga butir belum memiliki status, dan beberapa alasan masih perlu dilengkapi.
+
+Tidak ada butir yang dikecualikan karena setiap butir diturunkan dari kebijakan keamanan informasi perusahaan, sehingga yang dinilai adalah persyaratan yang memang ditujukan untuk lingkungan kerja SIS. Objek yang diaturnya juga ada di SIS. Karyawan dan pihak ketiga mengakses sistem perusahaan, perusahaan mengelola fasilitas pemrosesan informasi serta menggunakan dan mengembangkan sistem informasi, dan operasi tambang bergantung pada sistem tersebut. Keberlakuan juga dibedakan dari penerapan. Persyaratan yang belum dijalankan tetap dinyatakan berlaku, karena jika dikecualikan, kekurangannya tidak akan tercatat untuk ditindaklanjuti.
 
 Status penerapan setiap kontrol belum dinilai pada tahap ini. Dengan demikian, SoA baru menunjukkan kontrol yang seharusnya ada, belum membuktikan bahwa kontrol itu sudah berjalan. Perbedaan ini penting agar pembaca SoA tidak menganggap semua persyaratan sudah terpenuhi.
 
@@ -283,7 +292,7 @@ Status penerapan setiap kontrol belum dinilai pada tahap ini. Dengan demikian, S
 
 \subsubsection{Kebutuhan}
 
-Kontrol yang baik tetap tidak menjamin insiden tidak terjadi. Ketika insiden muncul, tim harus tahu siapa yang bertindak, apa yang dilakukan lebih dulu, dan kapan masalahnya perlu dilaporkan ke tingkat yang lebih tinggi. SIS sudah memiliki IRP khusus untuk FMS di ADMO yang disusun oleh Bapak Abdillahis Sajidiin. Dari dokumen itu, mentor menugaskan penulis membuat versi umum yang juga mencakup email, identitas, \textit{endpoint}, server, jaringan, dan data.
+Kontrol yang baik tetap tidak menjamin insiden tidak terjadi. Ketika insiden muncul, tim harus tahu siapa yang bertindak, apa yang dilakukan lebih dulu, dan kapan masalahnya perlu dilaporkan ke tingkat yang lebih tinggi. SIS sudah memiliki IRP khusus untuk FMS di ADMO yang disusun oleh Bapak Abdillahis Sajidiin. Dari dokumen itu, Mas Attaf Riski menugaskan penulis membuat versi umum yang juga mencakup email, identitas, \textit{endpoint}, server, jaringan, dan data.
 
 Penugasannya cukup spesifik. Draf harus dapat langsung diikuti oleh tim, membahas paling banyak enam jenis insiden, dan memuat \textit{playbook}, yaitu urutan langkah penanganan untuk satu jenis insiden. Setiap \textit{playbook} disusun dari validasi, penahanan dampak (\textit{containment}), perbaikan (\textit{remediation}), sampai eskalasi.
 
@@ -409,7 +418,7 @@ Dari percobaan ini terlihat bahwa jumlah peringatan yang masuk bisa banyak, seda
 \subsection{Kampanye Kesadaran Keamanan Siber}
 \label{subsec:awareness}
 
-Alat deteksi tidak banyak membantu jika pengguna terus mengeklik tautan palsu. Karena itu, SIS merencanakan kampanye keamanan siber bertajuk \textit{SIS Cyber Shield} untuk seluruh karyawan, yang dikoordinasikan oleh mentor. Penulis membantu perencanaannya sejak akhir Juni. Kampanye dimulai dengan pengenalan ancaman, dilanjutkan dengan edukasi dan penguatan kebiasaan, lalu ditutup dengan simulasi serangan. Setiap bulan memiliki tema sendiri seperti pada Tabel \ref{tab:tema}.
+Alat deteksi tidak banyak membantu jika pengguna terus mengeklik tautan palsu. Karena itu, SIS merencanakan kampanye keamanan siber bertajuk \textit{SIS Cyber Shield} untuk seluruh karyawan, yang dikoordinasikan oleh Mas Attaf Riski. Penulis membantu perencanaannya sejak akhir Juni. Kampanye dimulai dengan pengenalan ancaman, dilanjutkan dengan edukasi dan penguatan kebiasaan, lalu ditutup dengan simulasi serangan. Setiap bulan memiliki tema sendiri seperti pada Tabel \ref{tab:tema}.
 
 \begin{table}[htbp]
 \caption{Rencana tema bulanan kampanye kesadaran keamanan siber 2026}
@@ -428,12 +437,12 @@ Desember & \textit{Phishing} akhir tahun dan rangkuman\\
 \end{tabularx}
 \end{table}
 
-Penulis menyiapkan materi email massal, poster, dan skenario ancaman, termasuk merevisi poster \textit{phishing} (Gambar \ref{fig:poster-awareness}). Rencana kampanye juga menetapkan ukuran keberhasilan, seperti persentase email yang dibuka, kehadiran pelatihan, kenaikan nilai tes, dan penurunan jumlah pengguna yang mengeklik tautan pada simulasi \textit{phishing}. Karena pengukurannya dilakukan setelah kerja praktik selesai, hasilnya tidak dibahas dalam laporan ini.
+Penulis menyiapkan materi email massal, poster, dan skenario ancaman, termasuk merevisi poster \textit{phishing}. Materi kampanye dikirim secara berkala melalui email kepada seluruh karyawan. Gambar \ref{fig:poster-awareness} memperlihatkan salah satu draf poster \textit{phishing}. Tata letaknya memakai templat poster \textit{login} tanpa kata sandi milik perusahaan. Pada draf ini judulnya sudah diganti, sedangkan isinya masih berasal dari templat. Rencana kampanye juga menetapkan ukuran keberhasilan, seperti persentase email yang dibuka, kehadiran pelatihan, kenaikan nilai tes, dan penurunan jumlah pengguna yang mengeklik tautan pada simulasi \textit{phishing}. Karena pengukurannya dilakukan setelah kerja praktik selesai, hasilnya tidak dibahas dalam laporan ini.
 
 \begin{figure}[htbp]
 \centering
-\gambarkp[0.6\textwidth]{poster-awareness}{Masukkan poster phishing yang Anda buat atau revisi. Sumber: folder Cybersecurity Awareness Q3. Gunakan hanya poster karya Anda, dan tutup kontak/QR internal.}
-\caption{Contoh materi poster kampanye kesadaran keamanan siber}
+\gambarkp[0.6\textwidth]{poster-awareness}{Draf poster phishing. Tutup kontak dan QR internal.}
+\caption{Draf poster \textit{phishing} dengan templat poster perusahaan}
 \label{fig:poster-awareness}
 \end{figure}
 
@@ -664,24 +673,24 @@ Selain hasil teknis, kerja praktik juga menuntut kemampuan bekerja dengan orang 
 \subsection{Kolaborasi dan Komunikasi}
 \label{sec:kolaborasi}
 
-Arah pekerjaan dibahas bersama mentor, sedangkan hasilnya disampaikan kepada anggota tim dan pimpinan. Tabel \ref{tab:rapat} memuat pertemuan yang tercatat pada laporan kehadiran.
+Arah pekerjaan dibahas bersama mentor dan tim, sedangkan hasilnya disampaikan kepada anggota tim dan pimpinan. Tabel \ref{tab:rapat} memuat pertemuan yang tercatat pada laporan kehadiran.
 
 \begin{table}[H]
 \caption{Pertemuan laporan kemajuan dan konsultasi}
 \label{tab:rapat}
-\begin{tabularx}{\textwidth}{@{}L{1.7cm} L{3.2cm} L{3.4cm} Y@{}}
+\begin{tabularx}{\textwidth}{@{}L{2cm} L{4.6cm} Y@{}}
 \toprule
-\textbf{Tanggal} & \textbf{Bersama} & \textbf{Materi} & \textbf{Masukan dan tindak lanjut}\\
+\textbf{Tanggal} & \textbf{Bersama} & \textbf{Materi}\\
 \midrule
-5 Agustus & Bapak Abdillahis Sajidiin, Mas Attaf Riski, Bapak Risky & Kemajuan IRP & \isi{ISI}\\
-11 Agustus & Bapak Afi Ganafi, Bapak Rachmat Firdaus & Laporan kemajuan dan gambaran implementasi Azure & \isi{ISI}\\
-14 Agustus & Mas Attaf Riski & Konsultasi \textit{digital twin} di SIS & \isi{ISI}\\
-26 Agustus & Ibu Risma Ridwan, Mas Attaf Riski & Ruang server, topologi, \textit{switch}, LibreNMS, Wazuh, kampanye, SoA, IRP, DLM, dan penggunaan AI & \isi{ISI}\\
+5 Agustus & Bapak Abdillahis Sajidiin, Mas Attaf Riski, Bapak Risky & Kemajuan IRP\\
+11 Agustus & Bapak Afi Ganafi, Bapak Rahmat Firdaus & Laporan kemajuan dan gambaran implementasi Azure\\
+14 Agustus & Mas Attaf Riski & Konsultasi \textit{digital twin} di SIS\\
+26 Agustus & Ibu Risma Ridwan, Mas Attaf Riski & Ruang server, topologi, \textit{switch}, LibreNMS, Wazuh, kampanye, SoA, IRP, DLM, dan penggunaan AI\\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Penyusunan IRP dapat menjadi contoh. Mentor memberikan penugasan tertulis yang merinci cakupan dan keluarannya. Dokumen dasarnya adalah IRP FMS ADMO yang disusun oleh Bapak Abdillahis Sajidiin, sedangkan penulis menulis perluasannya menjadi draf umum. Kemajuan draf itu kemudian dibahas bersama keduanya dan Bapak Risky pada 5 Agustus 2026.
+Penyusunan IRP dapat menjadi contoh. Mas Attaf Riski memberikan penugasan tertulis yang merinci cakupan dan keluarannya. Dokumen dasarnya adalah IRP FMS ADMO yang disusun oleh Bapak Abdillahis Sajidiin, sedangkan penulis menulis perluasannya menjadi draf umum. Kemajuan draf itu kemudian dibahas bersama keduanya dan Bapak Risky pada 5 Agustus 2026.
 
 \subsection{Kendala dan Keputusan}
 \label{sec:kendala}
@@ -704,11 +713,20 @@ Ruang server & Sebagian harga, terutama paket Huawei, masih berupa asumsi & Angk
 SoA & Kalimat standar bersifat umum & Alasan keberlakuan disesuaikan dengan konteks perusahaan\\
 IRP & Draf yang ada hanya khusus FMS di ADMO & Diperluas menjadi draf umum dengan paling banyak enam jenis insiden utama\\
 \textit{Switch} & Alamat manajemen yang diperoleh dari DHCP dapat berubah dan menyulitkan teknisi & VLAN manajemen dirancang dengan alamat tetap\\
-LibreNMS & Penerusan \textit{syslog} ke Wazuh berlangsung selama enam hari kerja (17 dan 20--24 Juli) \isi{ISI: penyebab teknisnya} & Dikerjakan bertahap dan diuji dengan simulasi lalu lintas dari mesin virtual\\
+LibreNMS & Penerusan \textit{syslog} ke Wazuh berlangsung selama enam hari kerja (17 dan 20--24 Juli) & Dikerjakan bertahap dan diuji dengan simulasi lalu lintas dari mesin virtual\\
 Wazuh & Pemasangan lengkap membutuhkan waktu dan ruang lebih besar, sedangkan tujuannya hanya menguji fungsi & Memakai susunan \textit{single-node} dengan Docker\\
 DLM dan purwarupa & Kondisi tiap lokasi dan masa retensi belum dikonfirmasi pemilik data, dan purwarupa tidak tersambung ke SAP & Kondisi dan angka ditandai sebagai asumsi, sedangkan purwarupa memakai data tiruan\\
 Azure dan \textit{digital twin} & Konsep \textit{digital twin} yang dipelajari ditujukan untuk Azure, sedangkan percobaan memerlukan sarana yang bebas dicoba & Memakai FIWARE yang bersumber terbuka karena konsepnya serupa, dengan data tiruan\\
 \end{longtable}
+
+Penerusan \textit{syslog} ke Wazuh dikerjakan bersamaan dengan penyusunan IRP, DLM, dan materi kampanye. Catatan kegiatan tidak memuat penyebab teknisnya secara rinci. Pada integrasi seperti ini, hambatan yang umum terjadi adalah sebagai berikut.
+\begin{enumerate}
+    \item \textbf{Penerima belum diatur.} Wazuh harus diatur untuk menerima \textit{syslog}, termasuk mencantumkan alamat pengirim yang diizinkan \autocite{wazuhremote}. Kiriman dari alamat yang tidak terdaftar tidak akan diproses.
+    \item \textbf{\textit{Port} atau protokol tidak cocok.} LibreNMS dan Wazuh harus memakai \textit{port} dan protokol yang sama, baik \textit{Transmission Control Protocol} (TCP)\sg{TCP} maupun \textit{User Datagram Protocol} (UDP)\sg{UDP}. Karena Wazuh berjalan di dalam Docker, \textit{port} tersebut juga harus dibuka dari kontainer ke jaringan luar.
+    \item \textbf{Pesan diterima, tetapi tidak muncul sebagai peringatan.} LibreNMS mengirim peringatannya dalam format \textit{Request for Comments} (RFC)\sg{RFC} 3164 \autocite{librenmssyslog}. Wazuh baru menampilkannya sebagai peringatan jika ada \textit{decoder} dan aturan yang mengenali isi pesan tersebut.
+\end{enumerate}
+
+Pada percobaan berikutnya, pesan kesalahan dan hasil setiap langkah sebaiknya langsung dicatat agar penyebabnya dapat ditelusuri kembali.
 
 \subsection{Sikap Profesional dan Etika Kerja}
 \label{sec:etika}

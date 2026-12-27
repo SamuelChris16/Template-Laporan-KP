@@ -13,18 +13,14 @@ Cari `\isi{` di berkas `.tex`.
 
 | Berkas | Isi |
 |---|---|
-| `02 Lembar Pengesahan.tex` | Jabatan dan NIK pembimbing |
-| `Bab I` | Alasan memilih SIS |
-| `Bab II` | Sejarah SIS (dan visi/misi khusus SIS bila ada); konfirmasi garis pada bagan organisasi |
-| `Bab III` FMS ADMO | Tanggal dan peserta presentasi, tujuan, isi pokok, serta hasil |
-| `Bab III` SoA | Alasan tidak ada butir yang dikecualikan |
-| `Bab III` Kolaborasi | Masukan dari empat pertemuan |
-| `Bab III` Kendala | Penyebab teknis lamanya integrasi syslog LibreNMS ke Wazuh |
+| `02 Lembar Pengesahan.tex` | Jabatan dan NIK mentor |
 
-## 3. Gambar yang masih kosong
-`images/poster-awareness` (.png, .jpg, atau .pdf): poster phishing buatan atau revisi Anda.
-Tutup email, nomor, atau QR internal. Jika tidak ada, hapus blok `figure`-nya di Bab III
-beserta kalimat yang merujuknya.
+## 3. Perlu dicek sebelum diserahkan
+- `images/poster-awareness.png` masih berupa draf: judulnya phishing, isinya masih tentang passwordless.
+  Jika poster final sudah ada, simpan dengan nama yang sama, lalu sesuaikan kalimat dan keterangan gambarnya di Bab III.
+- Sejarah serta visi dan misi SIS di Bab II berasal dari sumber internet. Cocokkan dengan materi resmi HR.
+- Bagan organisasi di Bab II: garis penuh untuk susunan unit, garis putus-putus untuk bimbingan.
+- Kendala syslog di Bab III berisi hambatan yang umum terjadi, bukan penyebab yang tercatat.
 
 ## 4. Struktur Bab III
 Pekerjaan utama memakai urutan yang sama: Kebutuhan, Pelaksanaan, Hasil dan Pembelajaran.

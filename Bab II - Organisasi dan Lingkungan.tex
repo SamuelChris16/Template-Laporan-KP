@@ -10,9 +10,9 @@ SIS adalah anak perusahaan PT AlamTri Resources Indonesia Tbk, yang sebelumnya b
 
 Angka sebesar itu berarti setiap hari ada banyak data yang lahir di lokasi tambang, mulai dari hasil produksi, kondisi alat, sampai catatan keselamatan. Sebagian data tersebut dipantau dari \textit{Command Center} di HO melalui dasbor produksi, data FMS, GPS, \textit{drone}, dan kamera berbasis AI \autocite{alamtri2025}. Divisi teknologi informasi bertugas menjaga agar aliran data ini tetap berjalan dan aman.
 
-Sebagai bagian dari grup AlamTri, SIS mengikuti visi induk perusahaannya, yaitu menjadi grup pertambangan dan energi terkemuka di Indonesia. Misi grup mencakup kepuasan pelanggan, pengembangan karyawan, kemitraan dengan pemasok, pembangunan masyarakat dan negara, keselamatan serta kelestarian lingkungan, dan nilai bagi pemegang saham \autocite{alamtri2025}.
+Cikal bakal SIS adalah Dianlia Setyamukti, subkontraktor alat berat yang memulai usahanya pada tahun 1991 dan kemudian berkembang menjadi kontraktor tambang. Proyek-proyek awalnya antara lain berasal dari PT Adaro Indonesia dan PT Berau Coal. Mulai tahun 2002, karyawan dan aset operasionalnya dialihkan secara bertahap ke SIS \autocite{adaroservices}. Pada tahun yang sama, grup Adaro membeli saham pertamanya di SIS. Akuisisi SIS oleh Adaro Energy diselesaikan pada April 2008, dan laporan tahunan perusahaan untuk tahun tersebut mencatat kepemilikan sekitar 86\% \autocite{adaro2008}.
 
-\isi{ISI: sejarah singkat SIS (tahun berdiri dan tonggak penting) serta visi dan misi khusus SIS bila ada, dari materi resmi HR.}
+Visi SIS adalah menjadi perusahaan jasa pertambangan kelas dunia (\textit{to be a world class mining services company}). Misinya adalah menciptakan nilai yang berkelanjutan bagi para pemangku kepentingan demi masa depan yang lebih baik \autocite{tabitha2023}. Sebagai bagian dari grup AlamTri, SIS juga mengikuti visi induk perusahaannya, yaitu menjadi grup pertambangan dan energi terkemuka di Indonesia. Misi grup mencakup kepuasan pelanggan, pengembangan karyawan, kemitraan dengan pemasok, pembangunan masyarakat dan negara, keselamatan serta kelestarian lingkungan, dan nilai bagi pemegang saham \autocite{alamtri2025}.
 
 Di lingkungan internal, setiap lokasi kerja disebut dengan kodenya. Laporan ini memakai kode yang sama, seperti tercantum pada Tabel \ref{tab:lokasi}. Istilah \textit{job site} merujuk pada ketiga lokasi di Kalimantan.\sg{JAHO}
 
@@ -35,22 +35,18 @@ MACO & \textit{Job site} di Kalimantan Tengah\\
 \section{Struktur Organisasi}
 \label{sec:struktur-organisasi}
 
-Penulis bergabung sebagai peserta \textit{Student Program} di Divisi Teknologi Informasi. Divisi ini dipimpin oleh seorang \textit{Division Head} dan terbagi ke dalam beberapa departemen, masing-masing dipimpin oleh \textit{Department Head}. Salah satunya adalah Departemen \textit{IT Planning \& Infrastructure}, tempat penulis bekerja. Gambar \ref{fig:struktur} menunjukkan posisi penulis di dalam struktur tersebut. \isi{KONFIRMASI ke pembimbing: garis hubungan antara pembimbing lapangan, mentor, dan Department Head pada bagan.}
+Penulis bergabung sebagai peserta \textit{Student Program} di Divisi Teknologi Informasi. Divisi ini dipimpin oleh seorang \textit{Division Head} dan terbagi ke dalam beberapa departemen, masing-masing dipimpin oleh \textit{Department Head}. Salah satunya adalah Departemen \textit{IT Planning \& Infrastructure}, tempat penulis bekerja. Gambar \ref{fig:struktur} menunjukkan posisi penulis di dalam struktur tersebut. Garis penuh menunjukkan susunan unit kerja, sedangkan garis putus-putus menunjukkan hubungan bimbingan selama kerja praktik.
 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[node distance=0.6cm and 0.8cm]
   \node[kotak, text width=5cm] (dh) {\textit{IT Division Head}\\Afi Ganafi};
   \node[kotak, text width=5cm, below=of dh] (dept) {\textit{Department Head}\\\textit{IT Planning \& Infrastructure}\\Risma Ridwan};
-  \coordinate[below=0.5cm of dept] (mid);
-  \node[kotak, text width=4.2cm, below left=1cm and -1.6cm of dept] (pl) {Pembimbing lapangan\\Rachmat Firdaus};
-  \node[kotak, text width=4.2cm, below right=1cm and -1.6cm of dept] (mt) {Mentor\\Attaf Riski};
-  \node[data, text width=5cm, below=2.6cm of dept, fill=orange!25] (me) {\textit{Student Program}\\Penulis};
+  \node[data, text width=5cm, below=1cm of dept, fill=orange!25] (me) {\textit{Student Program}\\Penulis};
+  \node[kotak, text width=3cm, right=0.9cm of me] (mt) {Mentor\\Rahmat Firdaus};
   \draw[panah] (dh) -- (dept);
-  \draw[panah] (dept) -| (pl);
-  \draw[panah] (dept) -| (mt);
-  \draw[panah] (pl) |- (me);
-  \draw[panah] (mt) |- (me);
+  \draw[panah] (dept) -- (me);
+  \draw[panah, dashed] (mt) -- (me);
 \end{tikzpicture}
 \caption{Posisi penulis dalam struktur Divisi Teknologi Informasi SIS}
 \label{fig:struktur}

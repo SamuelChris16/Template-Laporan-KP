@@ -195,8 +195,10 @@
       \strng{authornamehash}{a66cf28cdd22a794238192dad83c11a8}
       \strng{authorfullhash}{a66cf28cdd22a794238192dad83c11a8}
       \strng{authorfullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \field{extraname}{1}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
@@ -210,6 +212,39 @@
       \endverb
       \verb{url}
       \verb https://docs.librenms.org/
+      \endverb
+    \endentry
+    \entry{librenmssyslog}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a66cf28cdd22a794238192dad83c11a8}{%
+           family={{LibreNMS}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{bibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorbibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authornamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{LibreNMS} Documentation: Syslog Transport}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.librenms.org/Alerting/Transports/Syslog/
+      \endverb
+      \verb{url}
+      \verb https://docs.librenms.org/Alerting/Transports/Syslog/
       \endverb
     \endentry
     \entry{azurelifecycle}{online}{}{}
@@ -298,6 +333,92 @@
       \verb 10.6028/NIST.SP.800-61r3
       \endverb
     \endentry
+    \entry{adaroservices}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=6369f9068205505335f51707786de41f}{%
+           family={{PT Adaro Energy Indonesia Tbk}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=54931a1484470336dbf9d6669c04d2fa}{%
+           family={{Adaro Energy}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{fullhash}{6369f9068205505335f51707786de41f}
+      \strng{fullhashraw}{6369f9068205505335f51707786de41f}
+      \strng{bibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{authorbibnamehash}{6369f9068205505335f51707786de41f}
+      \strng{authornamehash}{6369f9068205505335f51707786de41f}
+      \strng{authorfullhash}{6369f9068205505335f51707786de41f}
+      \strng{authorfullhashraw}{6369f9068205505335f51707786de41f}
+      \strng{shortauthorbibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthornamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhashraw}{54931a1484470336dbf9d6669c04d2fa}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{{Adaro Services}}
+      \field{urlday}{27}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://adaro.com/pages/read/7/23/Adaro%20Services
+      \endverb
+      \verb{url}
+      \verb https://adaro.com/pages/read/7/23/Adaro%20Services
+      \endverb
+    \endentry
+    \entry{adaro2008}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7b299abeca305707d64ef64be1563109}{%
+           family={{PT Adaro Energy Tbk}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=54931a1484470336dbf9d6669c04d2fa}{%
+           family={{Adaro Energy}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {PT Adaro Energy Tbk}%
+      }
+      \strng{namehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{fullhash}{7b299abeca305707d64ef64be1563109}
+      \strng{fullhashraw}{7b299abeca305707d64ef64be1563109}
+      \strng{bibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{authorbibnamehash}{7b299abeca305707d64ef64be1563109}
+      \strng{authornamehash}{7b299abeca305707d64ef64be1563109}
+      \strng{authorfullhash}{7b299abeca305707d64ef64be1563109}
+      \strng{authorfullhashraw}{7b299abeca305707d64ef64be1563109}
+      \strng{shortauthorbibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthornamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhashraw}{54931a1484470336dbf9d6669c04d2fa}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Annual Report 2008}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.alamtri.com/files/news/berkas_eng/110/Adaro-Energy-2008-Annual-Report-English.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.alamtri.com/files/news/berkas_eng/110/Adaro-Energy-2008-Annual-Report-English.pdf
+      \endverb
+    \endentry
     \entry{alamtri2025}{report}{}{}
       \name{author}{1}{}{%
         {{hash=2c22613d7f2a36fa9b5489af544404c2}{%
@@ -366,6 +487,44 @@
       \field{year}{2022}
       \field{dateera}{ce}
     \endentry
+    \entry{tabitha2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=54aba9be9ce4f21c9a276c91072c0b66}{%
+           family={Tabitha},
+           familyi={T\bibinitperiod},
+           given={Zefanya\bibnamedelima Alicia},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universitas Multimedia Nusantara}%
+      }
+      \strng{namehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{fullhash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{fullhashraw}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{bibnamehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authorbibnamehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authornamehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authorfullhash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authorfullhashraw}{54aba9be9ce4f21c9a276c91072c0b66}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Peran {Support Function People Development} pada {PT Saptaindra Sejati} (Subsidiary of {Adaro Energy Indonesia})}
+      \field{type}{Laporan MBKM}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://kc.umn.ac.id/id/eprint/26672
+      \endverb
+      \verb{url}
+      \verb https://kc.umn.ac.id/id/eprint/26672
+      \endverb
+    \endentry
     \entry{wazuh}{online}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=6fcdc45608b22bd6317a22b53ab44c64}{%
@@ -380,8 +539,10 @@
       \strng{authornamehash}{6fcdc45608b22bd6317a22b53ab44c64}
       \strng{authorfullhash}{6fcdc45608b22bd6317a22b53ab44c64}
       \strng{authorfullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \field{extraname}{1}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
@@ -395,6 +556,39 @@
       \endverb
       \verb{url}
       \verb https://documentation.wazuh.com/current/getting-started/architecture.html
+      \endverb
+    \endentry
+    \entry{wazuhremote}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6fcdc45608b22bd6317a22b53ab44c64}{%
+           family={{Wazuh}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{bibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorbibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authornamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Wazuh Documentation: Remote --- Local Configuration (ossec.conf)}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://documentation.wazuh.com/4.14/user-manual/reference/ossec-conf/remote.html
+      \endverb
+      \verb{url}
+      \verb https://documentation.wazuh.com/4.14/user-manual/reference/ossec-conf/remote.html
       \endverb
     \endentry
   \enddatalist
@@ -575,8 +769,10 @@
       \strng{authornamehash}{a66cf28cdd22a794238192dad83c11a8}
       \strng{authorfullhash}{a66cf28cdd22a794238192dad83c11a8}
       \strng{authorfullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \field{extraname}{1}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
@@ -590,6 +786,39 @@
       \endverb
       \verb{url}
       \verb https://docs.librenms.org/
+      \endverb
+    \endentry
+    \entry{librenmssyslog}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a66cf28cdd22a794238192dad83c11a8}{%
+           family={{LibreNMS}},
+           familyi={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{fullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{bibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorbibnamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authornamehash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhash}{a66cf28cdd22a794238192dad83c11a8}
+      \strng{authorfullhashraw}{a66cf28cdd22a794238192dad83c11a8}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{LibreNMS} Documentation: Syslog Transport}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.librenms.org/Alerting/Transports/Syslog/
+      \endverb
+      \verb{url}
+      \verb https://docs.librenms.org/Alerting/Transports/Syslog/
       \endverb
     \endentry
     \entry{azurelifecycle}{online}{}{}
@@ -678,6 +907,92 @@
       \verb 10.6028/NIST.SP.800-61r3
       \endverb
     \endentry
+    \entry{adaroservices}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=6369f9068205505335f51707786de41f}{%
+           family={{PT Adaro Energy Indonesia Tbk}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=54931a1484470336dbf9d6669c04d2fa}{%
+           family={{Adaro Energy}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{fullhash}{6369f9068205505335f51707786de41f}
+      \strng{fullhashraw}{6369f9068205505335f51707786de41f}
+      \strng{bibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{authorbibnamehash}{6369f9068205505335f51707786de41f}
+      \strng{authornamehash}{6369f9068205505335f51707786de41f}
+      \strng{authorfullhash}{6369f9068205505335f51707786de41f}
+      \strng{authorfullhashraw}{6369f9068205505335f51707786de41f}
+      \strng{shortauthorbibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthornamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhashraw}{54931a1484470336dbf9d6669c04d2fa}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{{Adaro Services}}
+      \field{urlday}{27}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://adaro.com/pages/read/7/23/Adaro%20Services
+      \endverb
+      \verb{url}
+      \verb https://adaro.com/pages/read/7/23/Adaro%20Services
+      \endverb
+    \endentry
+    \entry{adaro2008}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=7b299abeca305707d64ef64be1563109}{%
+           family={{PT Adaro Energy Tbk}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{shortauthor}{1}{}{%
+        {{un=0,uniquepart=base,hash=54931a1484470336dbf9d6669c04d2fa}{%
+           family={{Adaro Energy}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {PT Adaro Energy Tbk}%
+      }
+      \strng{namehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{fullhash}{7b299abeca305707d64ef64be1563109}
+      \strng{fullhashraw}{7b299abeca305707d64ef64be1563109}
+      \strng{bibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{authorbibnamehash}{7b299abeca305707d64ef64be1563109}
+      \strng{authornamehash}{7b299abeca305707d64ef64be1563109}
+      \strng{authorfullhash}{7b299abeca305707d64ef64be1563109}
+      \strng{authorfullhashraw}{7b299abeca305707d64ef64be1563109}
+      \strng{shortauthorbibnamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthornamehash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhash}{54931a1484470336dbf9d6669c04d2fa}
+      \strng{shortauthorfullhashraw}{54931a1484470336dbf9d6669c04d2fa}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{shortauthor}
+      \field{labeltitlesource}{title}
+      \field{title}{Annual Report 2008}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.alamtri.com/files/news/berkas_eng/110/Adaro-Energy-2008-Annual-Report-English.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.alamtri.com/files/news/berkas_eng/110/Adaro-Energy-2008-Annual-Report-English.pdf
+      \endverb
+    \endentry
     \entry{alamtri2025}{report}{}{}
       \name{author}{1}{}{%
         {{hash=2c22613d7f2a36fa9b5489af544404c2}{%
@@ -746,6 +1061,44 @@
       \field{year}{2022}
       \field{dateera}{ce}
     \endentry
+    \entry{tabitha2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=54aba9be9ce4f21c9a276c91072c0b66}{%
+           family={Tabitha},
+           familyi={T\bibinitperiod},
+           given={Zefanya\bibnamedelima Alicia},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Universitas Multimedia Nusantara}%
+      }
+      \strng{namehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{fullhash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{fullhashraw}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{bibnamehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authorbibnamehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authornamehash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authorfullhash}{54aba9be9ce4f21c9a276c91072c0b66}
+      \strng{authorfullhashraw}{54aba9be9ce4f21c9a276c91072c0b66}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Peran {Support Function People Development} pada {PT Saptaindra Sejati} (Subsidiary of {Adaro Energy Indonesia})}
+      \field{type}{Laporan MBKM}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://kc.umn.ac.id/id/eprint/26672
+      \endverb
+      \verb{url}
+      \verb https://kc.umn.ac.id/id/eprint/26672
+      \endverb
+    \endentry
     \entry{wazuh}{online}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=6fcdc45608b22bd6317a22b53ab44c64}{%
@@ -760,8 +1113,10 @@
       \strng{authornamehash}{6fcdc45608b22bd6317a22b53ab44c64}
       \strng{authorfullhash}{6fcdc45608b22bd6317a22b53ab44c64}
       \strng{authorfullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \field{extraname}{1}
       \field{sortinit}{W}
       \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{1}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \true{uniqueprimaryauthor}
@@ -775,6 +1130,39 @@
       \endverb
       \verb{url}
       \verb https://documentation.wazuh.com/current/getting-started/architecture.html
+      \endverb
+    \endentry
+    \entry{wazuhremote}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6fcdc45608b22bd6317a22b53ab44c64}{%
+           family={{Wazuh}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{fullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{bibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorbibnamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authornamehash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhash}{6fcdc45608b22bd6317a22b53ab44c64}
+      \strng{authorfullhashraw}{6fcdc45608b22bd6317a22b53ab44c64}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Wazuh Documentation: Remote --- Local Configuration (ossec.conf)}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://documentation.wazuh.com/4.14/user-manual/reference/ossec-conf/remote.html
+      \endverb
+      \verb{url}
+      \verb https://documentation.wazuh.com/4.14/user-manual/reference/ossec-conf/remote.html
       \endverb
     \endentry
   \enddatalist
