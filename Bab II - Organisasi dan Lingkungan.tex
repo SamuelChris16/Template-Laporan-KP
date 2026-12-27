@@ -40,12 +40,12 @@ Penulis mengikuti program kerja praktik sebagai \textit{Student Program} di ling
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[node distance=0.6cm and 0.8cm]
-  \node[kotak, text width=5cm] (dh) {\textit{IT Division Head}\\Afi Ganafi};
-  \node[kotak, text width=5cm, below=of dh] (dept) {\textit{Department Head}\\\textit{IT Planning \& Infrastructure}\\Risma Ridwan};
+  \node[kotak, text width=5cm] (dh) {\textit{IT Division Head}\Afi Ganafi};
+  \node[kotak, text width=5cm, below=of dh] (dept) {\textit{Department Head}\textit{IT Planning \& Infrastructure}\Risma Ridwan};
   \coordinate[below=0.5cm of dept] (mid);
-  \node[kotak, text width=4.2cm, below left=1cm and -1.6cm of dept] (pl) {Pembimbing lapangan\\Rachmat Firdaus};
-  \node[kotak, text width=4.2cm, below right=1cm and -1.6cm of dept] (mt) {Mentor\\Attaf Riski};
-  \node[data, text width=5cm, below=2.6cm of dept, fill=orange!25] (me) {\textit{Student Program}\\Penulis};
+  \node[kotak, text width=4.2cm, below left=1cm and -1.6cm of dept] (pl) {Pembimbing lapangan\Rachmat Firdaus};
+  \node[kotak, text width=4.2cm, below right=1cm and -1.6cm of dept] (mt) {Mentor\Attaf Riski};
+  \node[data, text width=5cm, below=2.6cm of dept, fill=orange!25] (me) {\textit{Student Program}\Penulis};
   \draw[panah] (dh) -- (dept);
   \draw[panah] (dept) -| (pl);
   \draw[panah] (dept) -| (mt);
