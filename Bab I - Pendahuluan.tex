@@ -1,30 +1,56 @@
-\cleardoublepage % memastikan bab baru dimulai di halaman ganjil (kanan)
 \chapter{PENDAHULUAN}
 \label{chap:pendahuluan}
-% --- Latar Belakang ---
-\section{Latar Belakang}
-\label{sec:latar_belakang}
-Tuliskanlah latar belakang dari pelaksanaan kerja praktik (KP) di perusahaan dan substansi yang digeluti berkaitan dengan tujuan, misi, visi atau fungsi perusahaan. Jelaskan pula alasan mengapa perusahaan tersebut dipilih sebagai tempat pelaksanaan kerja praktik.
 
-Untuk menuliskan paragraf berikutnya berikan jarak seperti contoh pada template ini. Sebuah paragraf hendaknya mengandung satu pokok pikiran dan beberapa kalimat gagasan pendukung.
-Paragraf berikutnya dapat dituliskan di sini. Pastikan setiap paragraf memiliki kesatuan ide yang jelas dan mendukung topik utama dari latar belakang kerja praktik ini.
+\section{Latar Belakang}
+\label{sec:latar-belakang}
+
+Dalam lingkungan akademik, bidang jaringan komputer, keamanan informasi, dan pengelolaan data umumnya diajarkan sebagai disiplin yang terpisah. Namun, pada praktik industri, ketiga aspek tersebut berintegrasi dalam satu ekosistem operasional yang dituntut bekerja secara berkesinambungan. Keterkaitan ini tercermin secara nyata pada operasional PT Saptaindra Sejati (SIS)\sg{SIS}, sebuah kontraktor jasa pertambangan di bawah naungan grup AlamTri yang bergerak di bidang penambangan, pekerjaan sipil, pembangunan infrastruktur, serta logistik darat \autocite{alamtri2025}. Meskipun kegiatan operasional tersebar di berbagai lokasi tambang yang terpisah secara geografis dari HO (\textit{Head Office})\sg{HO}, seluruh aliran data dan proses pengambilan keputusan tetap saling terhubung. Komitmen terhadap integrasi ini diperkuat melalui pembangunan \textit{Command Center} di HO Jakarta pada tahun 2025 yang diresmikan pada 4 Februari 2026 guna memantau aspek keselamatan kerja, aktivitas produksi, hingga pengangkutan batu bara \autocite{alamtri2025}. Seiring meningkatnya ketergantungan terhadap data dan sistem digital tersebut, setiap gangguan jaringan, kebocoran informasi, maupun ketidakakuratan data berpotensi menimbulkan dampak yang signifikan terhadap kelangsungan operasi perusahaan.
+
+\isi{ISI: 2--3 kalimat mengapa Anda memilih SIS sebagai tempat kerja praktik, misalnya apa yang ingin dipelajari dan mengapa SIS cocok untuk itu.}
+
+Menjawab tantangan tersebut, perusahaan perlu memenuhi tiga kebutuhan fundamental yang saling menopang, yaitu penyediaan infrastruktur jaringan yang andal guna menjamin kelancaran transmisi data dari lokasi tambang, perlindungan sistem informasi beserta kesiapan respons terhadap insiden keamanan, serta penerapan tata kelola data sejak tahap penciptaan hingga pemusnahan agar tidak terjadi penumpukan tanpa aturan. Pelaksanaan kerja praktik yang diuraikan dalam laporan ini berada pada irisan ketiga kebutuhan tersebut. Melalui penempatan di Departemen \textit{IT Planning \& Infrastructure} SIS, penulis berkontribusi secara langsung pada inisiatif di bidang infrastruktur, keamanan informasi, dan tata kelola data dengan cakupan pekerjaan mulai dari penyusunan kajian dan dokumen kebijakan hingga konfigurasi perangkat serta uji coba perangkat lunak.
 
 \section{Tempat dan Waktu Pelaksanaan}
-\label{sec:tempat_waktu}
-Tuliskan nama perusahaan tempat pelaksanaan kerja praktik beserta alamat lengkapnya. Jelaskan juga periode pelaksanaan kerja praktik, termasuk tanggal mulai dan tanggal selesai.
+\label{sec:tempat-waktu}
+
+Kerja praktik dilaksanakan dengan rincian pada Tabel \ref{tab:pelaksanaan}.
+
+\begin{table}[htbp]
+\caption{Tempat dan waktu pelaksanaan kerja praktik}
+\label{tab:pelaksanaan}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\toprule
+Perusahaan & PT Saptaindra Sejati (\textit{Head Office})\\
+Alamat & Gedung Graha Saptaindra, Jl. TB Simatupang Kav. 18, Cilandak Barat, Jakarta 12430\\
+Unit penempatan & \textit{IT Planning \& Infrastructure Department}, HO (JAHO)\\
+Periode & 19/06/2026 sampai 31/08/2026\\
+Jam kerja & 08.00--16.00 WIB\\
+Pembimbing lapangan & Rachmat Firdaus\\
+Mentor & Attaf Riski\\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \section{Ruang Lingkup Kerja Praktik}
-Tuliskan ruang lingkup kerja praktik yang dikerjakan di perusahaan, termasuk bidang atau area kerja yang menjadi fokus utama selama pelaksanaan KP. Jelaskan juga tugas-tugas atau proyek-proyek spesifik yang ditangani selama kerja praktik berlangsung.
-Deskripsi pekerjaan yang lengkap dapat dijelaskan di Bab \ref{chap:judul-pekerjaan}.
+\label{sec:ruang-lingkup}
+
+Pekerjaan selama kerja praktik dikelompokkan ke dalam tiga bidang berikut.
+\begin{enumerate}
+    \item \textbf{Infrastruktur teknologi informasi}, meliputi pemetaan topologi jaringan, evaluasi konfigurasi ruang server \textit{Command Center} di \textit{site} MACO, konfigurasi \textit{switch}, uji coba pemantauan jaringan, dan bahan presentasi jaringan khusus FMS di ADMO.
+    \item \textbf{Keamanan informasi}, meliputi penyusunan \textit{Statement of Applicability} (SoA)\sg{SoA} ISO/IEC 27001:2022, draf \textit{Incident Response Plan} (IRP)\sg{IRP}, uji coba implementasi Wazuh, serta materi kesadaran keamanan siber dan penggunaan \textit{Artificial Intelligence} (AI)\sg{AI}.
+    \item \textbf{Tata kelola data}, meliputi penyusunan draf \textit{Data Lifecycle Management} (DLM)\sg{DLM}, pembuatan purwarupa awal sistem rekomendasi retensi dokumen, serta eksplorasi layanan \textit{cloud} dan \textit{digital twin}.
+\end{enumerate}
+
+Untuk menjaga kerahasiaan perusahaan, pembahasan difokuskan pada proses, struktur, dan pertimbangan teknis, tanpa memuat alamat jaringan, data kontak, maupun isi dokumen rahasia. Uji coba perangkat lunak dilakukan pada lingkungan percobaan, sehingga angka yang tampil pada tangkapan layar bukan data insiden atau data operasional dari pihak perusahaan.
 
 \section{Sistematika Penulisan}
-Tuliskan sistematika penulisan laporan kerja praktik ini. Jelaskan secara singkat isi dari setiap bab yang ada dalam laporan ini, sehingga pembaca dapat memahami struktur dan alur penyajian laporan kerja praktik secara keseluruhan.
-Misalnya:
-\begin{itemize}
-    \item Bab I Pendahuluan: Berisi latar belakang, tempat dan waktu pelaksanaan, ruang lingkup kerja praktik, dan sistematika penulisan laporan.
-    \item Bab II Organisasi dan Lingkungan Kerja Praktik: Menjelaskan profil perusahaan, struktur organisasi, dan lingkungan kerja di perusahaan tempat pelaksanaan kerja praktik.
-    \item Bab III Deskripsi Pekerjaan: Menguraikan tugas-tugas dan proyek yang dikerjakan selama kerja praktik.
-    \item Bab IV Penutup: Menyajikan ringkasan hasil kerja praktik dan pengalaman yang diperoleh.
-    \item Lampiran: Berisi dokumen pendukung seperti foto, diagram, atau data lain yang relevan dengan kerja praktik.
-\end{itemize}
-Pastikan setiap bab dijelaskan secara singkat namun jelas agar pembaca dapat memahami isi laporan kerja praktik secara keseluruhan.
+\label{sec:sistematika}
+
+Laporan ini terdiri atas empat bab yang disusun berurutan.
+\begin{enumerate}
+    \item \textbf{Bab I Pendahuluan} menjelaskan mengapa pekerjaan ini dibutuhkan, tempat dan waktu pelaksanaan, serta ruang lingkupnya.
+    \item \textbf{Bab II Organisasi dan Lingkungan} mengenalkan perusahaan, unit kerja, dan lingkungan tempat pekerjaan dilakukan.
+    \item \textbf{Bab III Pekerjaan} menguraikan pelaksanaan setiap pekerjaan, mulai dari infrastruktur, keamanan informasi, sampai tata kelola data, termasuk kolaborasi, kendala, dan etika profesional yang dijalankan.
+    \item \textbf{Bab IV Penutup} merangkum hasil, mengevaluasi diri, memberikan saran, dan menyampaikan ucapan terima kasih.
+\end{enumerate}

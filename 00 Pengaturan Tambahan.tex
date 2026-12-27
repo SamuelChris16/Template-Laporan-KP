@@ -1,0 +1,53 @@
+% Perintah bantu khusus laporan ini. KP.cls tidak diubah.
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds}
+
+% ---------------------------------------------------------------
+% \isi{teks} : penanda bagian yang masih harus dilengkapi (merah).
+% ---------------------------------------------------------------
+\newcommand{\isi}[1]{\textcolor{red}{[#1]}}
+
+% ---------------------------------------------------------------
+% \gambarkp[lebar]{nama-berkas}{petunjuk}
+% Menampilkan images/<nama-berkas>.pdf/.png/.jpg jika berkasnya ada.
+% Jika belum ada, yang tampil adalah kotak "TEMPAT GAMBAR" berisi
+% petunjuk. Cukup simpan gambar dengan nama tersebut lalu kompilasi ulang.
+% ---------------------------------------------------------------
+\newcommand{\kotakgambar}[2]{%
+  \fbox{\begin{minipage}[c][5.2cm][c]{0.88\linewidth}\centering\singlespacing
+    \textbf{TEMPAT GAMBAR}\\[0.4em]
+    Simpan sebagai \texttt{images/\detokenize{#1}.png} (atau .jpg/.pdf)\\[0.6em]
+    \small\textcolor{red}{#2}
+  \end{minipage}}}
+\newcommand{\gambarkp}[3][\linewidth]{%
+  \IfFileExists{images/#2.pdf}{\includegraphics[width=#1,height=0.55\textheight,keepaspectratio]{images/#2.pdf}}{%
+  \IfFileExists{images/#2.png}{\includegraphics[width=#1,height=0.55\textheight,keepaspectratio]{images/#2.png}}{%
+  \IfFileExists{images/#2.jpg}{\includegraphics[width=#1,height=0.55\textheight,keepaspectratio]{images/#2.jpg}}{%
+  \kotakgambar{#2}{#3}}}}}
+
+% Penanda pemakaian pertama sebuah singkatan (dirujuk di Daftar Singkatan).
+\newcommand{\sg}[1]{\phantomsection\label{sg:#1}}
+
+% Gaya diagram
+\tikzset{
+  kotak/.style={draw, rounded corners=2pt, align=center, minimum height=1.1cm,
+                fill=blue!5, font=\small},
+  data/.style={draw, rounded corners=2pt, align=center, minimum height=1.1cm,
+               fill=gray!10, font=\small},
+  panah/.style={-{Latex[length=2.2mm]}, thick},
+}
+
+% Daftar berpoin dengan jarak yang rapi setelah paragraf.
+\setlist[enumerate]{nosep, topsep=0pt, partopsep=0pt}
+\setlist[itemize]{nosep, topsep=0pt, partopsep=0pt}
+
+% Garis pemisah algoritma yang rapi.
+\floatsetup[algorithm]{style=ruled,capposition=top}
+
+% Sedikit kelonggaran pemenggalan agar tidak ada baris yang melewati margin.
+\emergencystretch=2em
+
+\usepackage{rotating} % untuk gambar melintang (sidewaysfigure)
+\renewcommand{\arraystretch}{1.2}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
